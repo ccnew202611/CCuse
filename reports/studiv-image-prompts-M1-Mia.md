@@ -59,7 +59,7 @@ C-02／C-03 在簡報裡沒有專屬對標，這裡配的是版式最接近的 S
 3. 先生 4:5（`-F`）。滿意後在同一個對話接著輸入下面這句，生 9:16（`-S`）：
 
 ```
-Same design and same text, now as a vertical 9:16 image. Keep all important text inside the middle area, away from the top 14% and bottom 20% of the image.
+Same design and same text, now as a vertical 9:16 image. Put all text and graphics inside the middle band, between 17% and 77% of the image height. Leave the top 17% and bottom 23% as plain background, with no text, logos or important details there.
 ```
 
 4. 字拼錯就回覆：
