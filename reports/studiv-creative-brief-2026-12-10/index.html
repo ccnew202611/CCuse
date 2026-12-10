@@ -81,6 +81,19 @@ details summary{cursor:pointer;font-weight:600;padding:8px 0;min-height:44px;dis
 .say{font-weight:600;border-left:3px solid var(--acc);padding-left:10px}
 .ev{font-size:14px;color:var(--mut)}
 .brow{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,2fr) minmax(0,1fr);gap:12px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}.brow.h{font-size:13px;color:var(--mut);font-weight:600}
+.leg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:12px;margin:16px 0 8px}
+.lg{display:flex;gap:10px;align-items:flex-start;border-top:4px solid var(--acc);background:var(--panel);padding:10px 12px;border-radius:0 0 8px 8px;font-size:14px}
+.lg.dim{border-top-color:var(--mut)}.lg.dim .spl{color:var(--mut)}
+.lg b{font-size:17px}.lg p{margin:2px 0 0;color:var(--mut)}
+.grp{margin-top:30px}
+.gh{display:flex;gap:14px;align-items:flex-start;border-bottom:3px solid var(--ink);padding-bottom:10px}
+.gh h3{font-size:24px}.gh p{margin:2px 0;max-width:80ch}
+.gn{font-family:"Sofia Sans Condensed",sans-serif;font-weight:800;font-size:46px;line-height:.9;color:var(--acc)}
+.pr{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1.2fr) minmax(0,.8fr) minmax(0,1.6fr) minmax(0,1.3fr);gap:12px;padding:10px 0;border-bottom:1px solid var(--line);font-size:15px;align-items:start}
+.pr.h{font-size:13px;color:var(--mut);font-weight:600}
+.pr .c1{font-weight:600}.pr .c4{font-weight:600;color:var(--ink);border-left:3px solid var(--acc);padding-left:8px}.pr .c5{font-size:13px;color:var(--mut)}
+.tg{display:inline-block;background:var(--acc);color:#fff;font-weight:600;font-size:13px;padding:2px 8px;border-radius:5px;margin:0 4px 4px 0;white-space:nowrap}
+@media(max-width:760px){.pr.h{display:none}.pr{grid-template-columns:minmax(0,1fr);gap:4px}.pr span[data-l]::before{content:attr(data-l)"：";color:var(--mut);font-weight:400;font-size:13px}.pr .c4{border-left:0;padding-left:0}}
 .rk{display:inline-block;background:var(--ink);color:var(--bg);font-weight:600;font-size:13px;padding:2px 8px;border-radius:5px;margin-right:6px}
 .rk.top{background:var(--acc);color:#fff}
 .wl{display:inline-block;border:1px solid var(--acc);color:var(--acc);font-size:12px;font-weight:600;padding:1px 6px;border-radius:5px}
@@ -99,33 +112,59 @@ h3.adv{margin-top:34px}
 </head>
 <body>
 <header class="band"><div class="wrap">
-<h1>Studiv 英語廣告：主打 4 個賣點，第一批 4 個廣告組</h1>
+<h1>Studiv 英語廣告：3 群人、5 個賣點，第一批 4 個廣告組</h1>
 <p class="lede">對標素材只挑上線滿 10 天（11 月 30 日以前開始投）、沒有被 Meta 標成曝光低於 100 的在投廣告，再按曝光排名排序。排名是在該廣告主所有在投廣告裡的位置：廣告庫的預設順序就是曝光由高到低（我用「按曝光排序」重抓 Simone 的前 100 條核對過，順序完全一致），但看不到實際曝光數字。</p>
 <h2 style="margin-top:30px">主打賣點</h2>
-<p class="mut" style="max-width:80ch">一個賣點 = 一個購買理由 + 一群人。宣言式、命令式、前後對比、算帳、情緒圖這些只是「怎麼說」，同一個賣點的不同說法要放進同一個廣告組，不要拆開測。排名是對標在該廣告主所有在投廣告裡的曝光名次（只算上線滿 10 天的）。</p>
-<div class="sp">
-<div class="spc"><span class="spl">A</span><h3>省時間：不用再自己剪片</h3><p class="who">自己剪片的創作者 · 痛點認知</p><p class="say">I'm never editing a video myself again. / Stop editing your videos.</p><p><b>Studiv 證據：</b>拍完說一句，約 1 分鐘出初剪；剪片 4 小時 → 60 分鐘</p><p class="ev"><b>市場：講最多、跑最好。</b>Simone 影片前 25 名有 9 條在講這個（宣言式第 1、3、6、14 名，Stop editing 第 19–21 名，算時間帳第 23 名），深夜剪片圖片第 8 名；Sarah 相簿積壓第 32 名、跑 49 天。</p></div>
-<div class="spc"><span class="spl">B</span><h3>省錢：比剪輯師便宜，一次付清</h3><p class="who">付錢請人剪的老闆、教練 · 痛點認知</p><p class="say">Your editor charges $50–150 per video. Mia is $59, once.</p><p><b>Studiv 證據：</b>剪輯師一支 $50–150；Mia $59 一次付清，修改次數不限</p><p class="ev"><b>市場：很多家在講。</b>Yonko「25 支 × 剪輯費」圖片第 3 名、跑 57 天；Simone「一次付清、沒有月費」圖片第 9 名；Nurik、Ryan 都有 One payment. No subscription.</p></div>
-<div class="spc"><span class="spl">C</span><h3>不用學：說一句就改</h3><p class="who">想開始拍片的新手、老闆 · 方案認知</p><p class="say">No timeline. No keyframes. Just tell Mia what you want.</p><p><b>Studiv 證據：</b>沒有時間軸、沒有關鍵影格，打開瀏覽器就能用</p><p class="ev"><b>市場：有，多半搭配講。</b>Sarah 現場指揮 Claude 剪片第 6 名；Simone「我學了好幾年，你不用」第 51 名、「給老闆：不用剪輯技能」圖片第 38 名。</p></div>
-<div class="spc"><span class="spl">D</span><h3>成品夠好：看不出是 AI 剪的</h3><p class="who">知道 AI 能剪、但還在懷疑的人 · 產品認知</p><p class="say">This is my raw footage. This is what Mia turned it into.</p><p><b>Studiv 證據：</b>38 種剪輯風格，照你的品牌剪，不是模板</p><p class="ev"><b>市場：用成品證明有效，用嘴辯解無效。</b>前後對比 Simone 第 1、17 名，Can you tell 圖片第 5 名，Ryan 5 種風格第 4 名；「AI 剪得很假？」這類反駁只排第 46–168 名。</p></div>
-<div class="spc dim"><span class="spl">E</span><h3>多平台：1 條素材出 5 個版本（第二批）</h3><p class="who">同時經營多個平台的人 · 產品認知</p><p class="say">One recording. Five platform-ready videos.</p><p><b>Studiv 證據：</b>16:9、9:16、1:1 加封面</p><p class="ev"><b>市場：幾乎沒人講。</b>只有 Sarah 一條（第 11 名、跑 29 天）。這是 Studiv 的差異點，證據最少，放第二批測。</p></div>
+<p class="mut" style="max-width:80ch">先定義 5 個賣點（A–E），再按「目標人群 → 痛點 → 對應賣點」對照。同一個賣點的不同說法（宣言式、命令式、前後對比、情緒圖）放同一個廣告組，不要拆開測。市場證據的排名是該廣告主所有在投廣告裡的曝光名次，只算上線滿 10 天的。</p>
+<div class="leg">
+<div class="lg"><span class="spl">A</span><div><b>省時間</b><p>拍完說一句，Mia 約 1 分鐘出初剪；剪片 4 小時 → 60 分鐘</p></div></div>
+<div class="lg"><span class="spl">B</span><div><b>省錢</b><p>剪輯師一支 $50–150；Mia $59 一次付清、沒有月費、修改次數不限</p></div></div>
+<div class="lg"><span class="spl">C</span><div><b>不用學</b><p>沒有時間軸、沒有關鍵影格、不用寫 prompt，打開瀏覽器說一句就改</p></div></div>
+<div class="lg"><span class="spl">D</span><div><b>成品夠好</b><p>38 種剪輯風格，照你的品牌剪；用前後對比直接證明</p></div></div>
+<div class="lg dim"><span class="spl">E</span><div><b>多平台</b><p>1 條素材一次輸出 16:9、9:16、1:1 加封面（競品幾乎沒人講，第二批測）</p></div></div>
 </div>
-<div class="lists" style="margin-top:20px">
+<div class="grp"><div class="gh"><span class="gn">1</span><div><h3>已經知道 AI 能剪，但覺得剪不好</h3><p class="who">產品認知</p><p>他們不缺「AI 能剪」這個資訊，缺的是相信。不要講道理，前 3 秒直接放成品。</p></div></div>
+<div class="pr h"><span>細分人群</span><span>痛點（他心裡的話）</span><span>對應賣點</span><span>Hook 範例</span><span>市場證據</span></div>
+<div class="pr"><span class="c1" data-l="人群">試過 AI 工具，效果很罐頭</span><span data-l="痛點">「AI 剪的都長一樣，一看就是 AI」</span><span data-l="賣點"><span class="tg">D 成品夠好</span></span><span class="c4" data-l="Hook">This is my raw footage. This is what Mia turned it into.</span><span class="c5" data-l="市場">前後對比 Simone 第 1、17 名；用嘴反駁「AI 不假」只排第 46–168 名</span></div>
+<div class="pr"><span class="c1" data-l="人群">照教學抄 prompt，剪不出範例的效果</span><span data-l="痛點">「別人剪得好，我照抄就是不行」</span><span data-l="賣點"><span class="tg">D 成品夠好</span><span class="tg">C 不用學</span></span><span class="c4" data-l="Hook">Your AI can already edit. It just can&#x27;t edit well.</span><span class="c5" data-l="市場">Avatar Hype 的核心定位（你提供的資料）</span></div>
+<div class="pr"><span class="c1" data-l="人群">被一堆 AI 工具和教學搞昏</span><span data-l="痛點">「教學看不完，工具有上百個」</span><span data-l="賣點"><span class="tg">C 不用學</span></span><span class="c4" data-l="Hook">Stop watching tutorials. Stop juggling ten AI tools.</span><span class="c5" data-l="市場">Diego「AI 太複雜」（你提供的資料）</span></div>
+<div class="pr"><span class="c1" data-l="人群">擔心觀眾看出是 AI 剪的</span><span data-l="痛點">「我的品牌不能看起來廉價」</span><span data-l="賣點"><span class="tg">D 成品夠好</span></span><span class="c4" data-l="Hook">Can you tell Mia edited this?</span><span class="c5" data-l="市場">Simone 圖片第 5 名</span></div>
+<div class="pr"><span class="c1" data-l="人群">知道好壞差在剪法，不在軟體</span><span data-l="痛點">「專業剪輯師到底怎麼剪？」</span><span data-l="賣點"><span class="tg">D 成品夠好</span></span><span class="c4" data-l="Hook">The difference between a cheap edit and a great one isn&#x27;t the software. It&#x27;s the cuts.</span><span class="c5" data-l="市場">Diego「剪輯專業度」（你提供的資料）；適合課程</span></div>
+</div>
+<div class="grp"><div class="gh"><span class="gn">2</span><div><h3>有剪輯需求，但還不知道 AI 可以剪</h3><p class="who">痛點認知</p><p>先戳痛點（時間、錢、不會剪），再揭曉 AI 可以幫你剪。每支素材只主打一個好處；風格和品質放在中段當證明。</p></div></div>
+<div class="pr h"><span>細分人群</span><span>痛點（他心裡的話）</span><span>對應賣點</span><span>Hook 範例</span><span>市場證據</span></div>
+<div class="pr"><span class="c1" data-l="人群">自己剪片的創作者</span><span data-l="痛點">「拍 10 分鐘，剪一整晚」</span><span data-l="賣點"><span class="tg">A 省時間</span></span><span class="c4" data-l="Hook">I&#x27;m never editing a video myself again.</span><span class="c5" data-l="市場">Simone 第 1、3、6、14 名；Stop editing 第 19–21 名</span></div>
+<div class="pr"><span class="c1" data-l="人群">想比同行發更多的創作者</span><span data-l="痛點">「別人一週發 5 支，我只發 1 支」</span><span data-l="賣點"><span class="tg">A 省時間</span></span><span class="c4" data-l="Hook">You film, Mia edits, and you post twice as much as your competitors.</span><span class="c5" data-l="市場">Diego「效率對比」（你提供的資料）</span></div>
+<div class="pr"><span class="c1" data-l="人群">拍了沒發、素材堆在相簿的人</span><span data-l="痛點">「相簿裡 20 支影片都沒剪」</span><span data-l="賣點"><span class="tg">A 省時間</span></span><span class="c4" data-l="Hook">If editing is the reason you&#x27;re not posting consistently, this is for you.</span><span class="c5" data-l="市場">Simone 第 22 名；Sarah 第 32 名、跑 49 天</span></div>
+<div class="pr"><span class="c1" data-l="人群">請剪輯師的老闆、教練</span><span data-l="痛點">「每支付 $50–150，還要等好幾天」</span><span data-l="賣點"><span class="tg">B 省錢</span></span><span class="c4" data-l="Hook">Your editor charges $50–150 per video. Mia is $59, once.</span><span class="c5" data-l="市場">Yonko 帳單圖第 3 名、跑 57 天</span></div>
+<div class="pr"><span class="c1" data-l="人群">被剪輯師拖稿的人</span><span data-l="痛點">「剪輯師 6 天沒回訊息」</span><span data-l="賣點"><span class="tg">B 省錢</span><span class="tg">A 省時間</span></span><span class="c4" data-l="Hook">My editor hadn&#x27;t replied in 6 days. So I stopped waiting.</span><span class="c5" data-l="市場">Avatar Hype（你提供的資料）</span></div>
+<div class="pr"><span class="c1" data-l="人群">每月付一堆 AI 訂閱的人</span><span data-l="痛點">「每個月付好幾個 AI 工具」</span><span data-l="賣點"><span class="tg">B 省錢</span></span><span class="c4" data-l="Hook">How much did you spend on AI subscriptions this year? Mia is $59. Once.</span><span class="c5" data-l="市場">Simone「一次付清、沒有月費」圖片第 9 名；Avatar Hype、Diego 都有</span></div>
+<div class="pr"><span class="c1" data-l="人群">想拍片但不會剪的新手</span><span data-l="痛點">「我連 Premiere 都打不開」</span><span data-l="賣點"><span class="tg">C 不用學</span></span><span class="c4" data-l="Hook">I spent years learning to edit. You don&#x27;t have to.</span><span class="c5" data-l="市場">Simone 第 51 名；Sarah 現場指揮第 6 名</span></div>
+<div class="pr"><span class="c1" data-l="人群">同時經營多個平台的人</span><span data-l="痛點">「一支影片要改 5 種尺寸」</span><span data-l="賣點"><span class="tg">E 多平台</span></span><span class="c4" data-l="Hook">One recording. Five platform-ready videos.</span><span class="c5" data-l="市場">Sarah 第 11 名（市場上很少人講）</span></div>
+<div class="pr"><span class="c1" data-l="人群">特定行業：教練、店家、房仲等</span><span data-l="痛點">「我是做 ___ 的，沒空學剪片」</span><span data-l="賣點"><span class="tg">A 省時間</span><span class="tg">C 不用學</span></span><span class="c4" data-l="Hook">June coaches all day and films his workouts in between…</span><span class="c5" data-l="市場">Simone 健身教練、麵包師小故事（第 107、128 名）</span></div>
+</div>
+<div class="grp"><div class="gh"><span class="gn">3</span><div><h3>接案剪輯師，和想開始接案的人</h3><p class="who">另開廣告系列</p><p>訊息和前兩群相反：對老闆說「不用再請剪輯師」，對剪輯師說「用 AI 接更多案」。兩邊素材一定要分開投，以課程為主。</p></div></div>
+<div class="pr h"><span>細分人群</span><span>痛點（他心裡的話）</span><span>對應賣點</span><span>Hook 範例</span><span>市場證據</span></div>
+<div class="pr"><span class="c1" data-l="人群">怕被 AI 取代的剪輯師</span><span data-l="痛點">「AI 會搶我飯碗嗎？」</span><span data-l="賣點"><span class="tg">A 省時間</span></span><span class="c4" data-l="Hook">Editors who use AI will replace the ones who don&#x27;t.</span><span class="c5" data-l="市場">Simone 第 116 名</span></div>
+<div class="pr"><span class="c1" data-l="人群">案子多、做不完的剪輯師</span><span data-l="痛點">「一天只能交 2 支，推掉好多案子」</span><span data-l="賣點"><span class="tg">A 省時間</span></span><span class="c4" data-l="Hook">Mia does the first cut in a minute. You do the finishing.</span><span class="c5" data-l="市場">Ryan 本人是剪輯師，第 3 名</span></div>
+<div class="pr"><span class="c1" data-l="人群">被客戶一直改稿的剪輯師</span><span data-l="痛點">「改了字幕，轉場又要全部重調」</span><span data-l="賣點"><span class="tg">C 不用學</span></span><span class="c4" data-l="Hook">Version 7. “One tiny change.” That&#x27;s one sentence now.</span><span class="c5" data-l="市場">Simone 剪輯師 Ed 小故事（第 80、106 名）；Avatar Hype 也有</span></div>
+<div class="pr"><span class="c1" data-l="人群">想提高單價的剪輯師</span><span data-l="痛點">「一支才收 $50」</span><span data-l="賣點"><span class="tg">E 多平台</span></span><span class="c4" data-l="Hook">Deliver five platform cuts for the price of one edit.</span><span class="c5" data-l="市場">Studiv 自己的差異點</span></div>
+<div class="pr"><span class="c1" data-l="人群">想開始接案的新手</span><span data-l="痛點">「品牌私訊我要一支廣告，我做得出來嗎？」</span><span data-l="賣點"><span class="tg">C 不用學</span></span><span class="c4" data-l="Hook">A brand DMs you: “Here&#x27;s my product. I need an ad.” Can you deliver it today?</span><span class="c5" data-l="市場">Avatar Hype「接案情境」（你提供的資料）；不能寫具體收入</span></div>
+</div>
+<div class="lists" style="margin-top:24px">
 <div><h3>不算賣點，但每條素材都可以帶</h3>
 <p><b>7 天退款保證：</b>放在結尾降低顧慮。Simone 的保證圖只排第 115、126 名，不要當主打。</p>
-<p><b>限時價：</b>屬於報價，只給看過但還沒買的人（再行銷）。課程有原價 $149、現價 $79 可以用；Mia 沒有寫限時價，不要做倒數促銷。</p>
-<p><b>課程（$79）：</b>另開廣告系列，主打 C 不用學 + Ethan 背書（200K+ 訂閱、120+ 支影片）。</p></div>
-<div><h3>市場在講、Studiv 還沒用的</h3>
-<p><b>不用裝任何東西：</b>Ryan、Aimpact、Nurik、Sarah 賣的都是要裝進 Claude 的技能包。如果 Mia 打開瀏覽器就能用，這是差異點（要先跟產品確認）。</p>
-<p><b>反課程：</b>Ryan、Aimpact 主打 No course. Just a skill. 對 Mia 有利，但會和自家課程打架，兩個產品的廣告分開講。</p>
-<p><b>創辦人背書：</b>Ryan 第 3 名是 I used to sell videos for thousands of dollars, now you can install me。最適合用在課程。</p></div>
+<p><b>限時價：</b>只給看過但還沒買的人（再行銷）。課程有原價 $149、現價 $79；Mia 沒有寫限時價，不要做倒數促銷。</p></div>
+<div><h3>要先跟產品確認的差異點</h3>
+<p><b>不用裝任何東西：</b>Ryan、Aimpact、Nurik、Sarah 賣的都是要裝進 Claude 的技能包，Avatar Hype、Diego 賣的是 prompt 和教學。如果 Mia 打開瀏覽器就能用、不用寫 prompt，這是最大的差異點。</p>
+<p><b>課程（$79）：</b>另開廣告系列，主打第 1 群的「學專業剪法」和第 3 群，加上 Ethan 背書（200K+ 訂閱、120+ 支影片）。</p></div>
 </div>
 <h2 style="margin-top:34px">第一批：4 個廣告組</h2>
 <div class="board"><div class="brow h"><span>廣告組</span><span>圖片 3 張</span><span>影片</span></div>
 <div class="brow"><span><b>A 省時間</b></span><span>I2 深夜情緒圖、I8 大實話人像、I8 Stop editing 字卡</span><span><a class="chip on" href="#V1">V1</a><br><small class="mut">V5 命令式當另一個開頭</small></span></div>
-<div class="brow"><span><b>B 省錢</b></span><span>I4 帳單算式、I3 一次付清、I4 收據對比</span><span><a class="chip on" href="#V7">V7</a></span></div>
+<div class="brow"><span><b>B 省錢</b></span><span>I4 帳單算式、I3 一次付清、「一年花多少在 AI 訂閱」</span><span><a class="chip on" href="#V7">V7</a></span></div>
 <div class="brow"><span><b>C 不用學</b></span><span>I6 老闆版、「You don't have to learn editing」、No timeline 字卡</span><span><a class="chip on" href="#V3">V3</a></span></div>
-<div class="brow"><span><b>D 成品夠好</b></span><span>I1 Can you tell、I7 我拍 Mia 剪、5 種風格並排</span><span><a class="chip on" href="#V2">V2</a> <a class="chip on" href="#V4">V4</a></span></div>
+<div class="brow"><span><b>D 成品夠好</b></span><span>I1 Can you tell、I7 我拍 Mia 剪、5 種風格並排</span><span><a class="chip on" href="#V2">V2</a> <a class="chip on" href="#V4">V4</a><br><small class="mut">V2 可試開頭「Your AI can already edit. It just can't edit well.」</small></span></div>
 </div>
 <p class="note" style="margin-top:12px">共 12 張圖、5 支影片。每個廣告組放 3 條素材、ABO 平均分預算，測完看哪個賣點的購買成本最低，下一批就在那個賣點裡多做不同的表現形式。</p>
 <h2 style="margin-top:34px">所有方向一覽</h2>
