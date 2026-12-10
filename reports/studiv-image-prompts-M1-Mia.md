@@ -143,20 +143,19 @@ Footer row: on the left, a small rounded #FF5A1F square icon with a white sparkl
 Minimal, typographic, lots of negative space. Render all text exactly as written, no other text.
 ```
 
-### M1-B-03｜兩張 AI 帳單，二選一｜主測
+### M1-B-03｜兩張剪輯帳單，二選一｜主測
 上傳：`M1-B-03_ref_yonko_i004.jpg`
 
 ```
-The reference image on this page is a competitor ad. Match its layout, spacing, typography and polish as closely as possible, but do not copy its text, logo, brand name, footer, currency or lime-green color. Use only the text below.
-Vertical 4:5 graphic ad, warm off-white background (#F6F3EE) with a faint grid.
+The reference image on this page is a competitor ad. Match its layout, spacing, typography and polish as closely as possible, but do not copy its logo, brand name, currency or lime-green color. Use only the text below.
+Vertical 4:5 graphic ad, warm off-white background (#F6F3EE) with a faint grid and a soft orange glow in the lower right.
 Top-left: a small #FF5A1F square icon.
-Big bold black headline on two lines: "Two AI bills." and "Pick one." — "Pick one." has a #FF5A1F highlighter stroke behind it.
-Layout, top to bottom, exactly like the reference: headline at the top-left, then two full-width cards stacked vertically (not overlapping, not tilted), then a black bar, then a small pill.
-Card 1: a white receipt-style card with a small grey monospace label "AI EDITING APP · MONTHLY" and a small red "DUE" stamp in the corner. Rows, label on the left and value on the right: "Monthly plan" "$29/mo", "Next bill" "in 30 days", and a bold total row "Year one" "$348".
-Card 2: the same receipt style but with #FF5A1F background and white text, label "STUDIV MIA" and a small white "PAID" stamp. Rows: "AI video editor" "$59", "Updates" "free for life", "Next bill" "never", and a bold total row "Total" "$59 once".
-Below the cards, a wide black rounded bar with white text: "Already pay for ChatGPT, Claude, Gemini or Grok? " followed by "Mia works there too." in #FF5A1F.
-Under it, a small black pill with a #FF5A1F dot and white text: "Mia by Studiv · 7-day money-back guarantee".
-Tiny grey text at the very bottom: "*Example monthly plan for comparison."
+Big bold black headline on two lines: "Two editing bills." and "Pick one." — "Pick one." has a #FF5A1F highlighter stroke behind it.
+Layout, top to bottom, exactly like the reference: headline, then two full-width cards stacked vertically (not overlapping, not tilted), then a black bar, then a small pill.
+Card 1: white card with a small grey monospace label "EDITOR · MONTHLY" and a small red "DUE" stamp in the top-right corner. Rows with thin dividers, label on the left and value on the right: "Video edits × 25" "$2,500", "Revisions" "wait 3 days", "Next bill" "in 30 days". Last row: "Total" on the left, and on the right a very large bold "$2,500" followed by a small "/mo".
+Card 2: #FF5A1F card with white text, small monospace label "STUDIV MIA" and a white "PAID" stamp in the top-right corner. Rows: "Your AI editor" "$59", "Changes" "fixed in minutes", "Next bill" "never". Last row: "Total" on the left, and on the right a very large bold "$59" followed by a small "once".
+Below the cards, a wide black rounded bar with white text: "One month of editor bills pays for this " followed by "42 times over." in #FF5A1F.
+Under it, a black pill with a #FF5A1F dot and white text: "No AI plan needed. Also works in ChatGPT, Claude, Gemini & Grok."
 Clean, modern, fintech-style layout. Render all text exactly as written, no other text.
 ```
 
