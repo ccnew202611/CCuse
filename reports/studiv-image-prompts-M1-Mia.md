@@ -99,8 +99,8 @@ No other text, no logos, no watermarks.
 ```
 The person is a fictional American content creator (call him ALEX): a man in his early 30s, light-brown short hair, light stubble, friendly and expressive face, plain dark t-shirt. He must look like an ordinary real person, not a model, and must not resemble any real or famous person. The reference image on this page is a competitor ad. Recreate its scene around ALEX: a similar background, room, lighting, camera angle and framing (a dim home studio, warm window light, a podcast microphone in front of him, talking to camera), and copy its caption-bar layout, size and position. The face and text in the reference image are pixelated on purpose. Never recreate, guess or restore the person in the reference image: do not use their face, hair, body, tattoos or jewelry, and the result must not look like them. Do not use or guess any text from the reference image; use only the text written in this prompt, and do not copy its brand, logo or green color.
 Make it vertical 4:5 and photorealistic, like a paused frame from a talking-head video, not a polished studio portrait. Add two caption bars just below his chin, centered, styled like short-video captions with rounded corners:
-Bar 1: white background, bold black text: "Stop editing your videos."
-Bar 2: #FF5A1F background, bold white text: "Filming takes minutes. Editing takes hours."
+Bar 1: white background, bold black text: "10 minutes to film."
+Bar 2: #FF5A1F background, bold white text: "So why does the edit take all night?"
 No other text, no logos, no watermarks.
 ```
 
@@ -115,12 +115,12 @@ No other text, no logos, no watermarks.
 The reference image on this page is a competitor ad. Match its layout, spacing, typography and polish as closely as possible, but do not copy its logo, brand name, currency or lime-green color. Use only the text below.
 Vertical 4:5 graphic ad, warm off-white background (#F6F3EE) with a faint grid and a soft orange glow in the lower right.
 Top-left: a small #FF5A1F square icon and the text "Studiv Mia".
-Grey text: "25 videos × $100 an editor"
+Grey text: "25 videos a month at $100 each"
 Below it, a huge black number "$2,500" with a thick red strikethrough line.
-Small grey text: "every single month"
-Small grey italic text: "...or"
-A rounded card with #FF5A1F background and a soft shadow, left-aligned, containing white text: small "Studiv Mia", huge "$59", and smaller "One payment. 25+ videos a month, forever."
-Lower down, a wide black rounded bar with white text: "One month of editor bills pays for this " followed by "42 times over." in #FF5A1F.
+Small grey text: "your editing bill, month after month"
+Small grey italic text: "instead:"
+A rounded card with #FF5A1F background and a soft shadow, left-aligned, containing white text: small "Studiv Mia", huge "$59", and smaller "Pay once. Edit every video you make."
+Lower down, a wide black rounded bar with white text: "Your first month of editor bills could buy Mia " followed by "42 times." in #FF5A1F.
 Under it, a small black pill with a #FF5A1F dot and white text: "No AI plan needed. Also works in ChatGPT, Claude, Gemini & Grok."
 Clean, modern, fintech-style layout with lots of space. Render all text exactly as written, no other text.
 ```
@@ -131,13 +131,13 @@ Clean, modern, fintech-style layout with lots of space. Render all text exactly 
 ```
 The reference image on this page is a competitor ad. Match its layout, spacing, typography and polish as closely as possible, but do not copy its logo, brand name, footer text or green color. Use only the text below.
 Vertical 4:5 graphic ad, near-black background (#111111) with a subtle grain and a soft dark-orange glow near the bottom.
-Huge bold sans-serif headline, left-aligned, stacked on six lines:
-"One" (white)
-"payment." (white)
-"Lifetime" (white)
-"access." (white)
-"No /month" — "No" in #FF5A1F; "/month" in grey, smaller and thinner, with a thin red strikethrough line across it, like a crossed-out price suffix
-"subscription." (#FF5A1F)
+Huge bold sans-serif headline, left-aligned, stacked on six lines (no strikethrough anywhere):
+"Pay" (white)
+"once." (white)
+"Own it" (white)
+"forever." (white)
+"Never billed" (#FF5A1F)
+"again." (#FF5A1F)
 Below, smaller light-grey text on two lines: "$59 once. Use it on every video you make." and "Free updates for life."
 Footer row: on the left, a small rounded #FF5A1F square icon with a white sparkle, next to two lines of text: "Mia" (white, bold) and "by Studiv" (grey, small). On the right, a dark rounded pill with a small shield icon and grey text: "7-day money-back guarantee".
 Minimal, typographic, lots of negative space. Render all text exactly as written, no other text.
@@ -150,11 +150,11 @@ Minimal, typographic, lots of negative space. Render all text exactly as written
 The reference image on this page is a competitor ad. Match its layout, spacing, typography and polish as closely as possible, but do not copy its logo, brand name, currency or lime-green color. Use only the text below.
 Vertical 4:5 graphic ad, warm off-white background (#F6F3EE) with a faint grid and a soft orange glow in the lower right.
 Top-left: a small #FF5A1F square icon.
-Big bold black headline on two lines: "Two editing bills." and "Pick one." — "Pick one." has a #FF5A1F highlighter stroke behind it.
+Big bold black headline on two lines: "Which bill" and "would you rather pay?" — "rather pay?" has a #FF5A1F highlighter stroke behind it.
 Layout, top to bottom, exactly like the reference: headline, then two full-width cards stacked vertically (not overlapping, not tilted), then a black bar, then a small pill.
-Card 1: white card with a small grey monospace label "EDITOR · MONTHLY" and a small red "DUE" stamp in the top-right corner. Rows with thin dividers, label on the left and value on the right: "Video edits × 25" "$2,500", "Revisions" "wait 3 days", "Next bill" "in 30 days". Last row: "Total" on the left, and on the right a very large bold "$2,500" followed by a small "/mo".
-Card 2: #FF5A1F card with white text, small monospace label "STUDIV MIA" and a white "PAID" stamp in the top-right corner. Rows: "Your AI editor" "$59", "Changes" "fixed in minutes", "Next bill" "never". Last row: "Total" on the left, and on the right a very large bold "$59" followed by a small "once".
-Below the cards, a wide black rounded bar with white text: "One month of editor bills pays for this " followed by "42 times over." in #FF5A1F.
+Card 1: white card with a small grey monospace label "EDITOR · MONTHLY" and a small red "DUE" stamp in the top-right corner. Rows with thin dividers, label on the left and value on the right: "Video edits × 25" "$2,500", "Change requests" "back in 2–3 days", "Renews" "every 30 days". Last row: "Total" on the left, and on the right a very large bold "$2,500" followed by a small "/mo".
+Card 2: #FF5A1F card with white text, small monospace label "STUDIV MIA" and a white "PAID" stamp in the top-right corner. Rows: "Your AI editor" "$59", "Change requests" "re-rendered in ~2 min", "Renews" "never". Last row: "Total" on the left, and on the right a very large bold "$59" followed by a small "once".
+Below the cards, a wide black rounded bar with white text: "Your first month of editor bills could buy Mia " followed by "42 times." in #FF5A1F.
 Under it, a black pill with a #FF5A1F dot and white text: "No AI plan needed. Also works in ChatGPT, Claude, Gemini & Grok."
 Clean, modern, fintech-style layout. Render all text exactly as written, no other text.
 ```
@@ -169,12 +169,12 @@ Clean, modern, fintech-style layout. Render all text exactly as written, no othe
 ```
 The reference image on this page is a competitor ad. Match its layout, spacing, typography and polish as closely as possible, but do not copy its text, logo, brand name, footer, currency or green color. Use only the text below.
 Vertical 4:5 graphic ad, near-black background with a subtle grain and a soft dark-orange glow.
-Small rounded outlined label at the top-left, #FF5A1F text: "For business owners".
-Huge bold white headline on two lines: "Professional" "videos."
-Next line, large bold #FF5A1F text: "No editing skills needed."
-Below, a wide dark rounded input box with a thin #FF5A1F border, a "+" on the left, the typed text "Make it look like my brand." with a blinking cursor, and a round #FF5A1F send button with a white arrow.
+Small rounded outlined label at the top-left, #FF5A1F text: "Made for busy business owners".
+Huge bold white headline on two lines: "On-brand videos." "Every week."
+Next line, large bold #FF5A1F text: "Zero editing skills."
+Below, a wide dark rounded input box with a thin #FF5A1F border, a "+" on the left, the typed text "Use my logo colors and a clean font." with a blinking cursor, and a round #FF5A1F send button with a white arrow.
 Under it, a dark rounded panel with three large font samples "Aa", "Aa", "Aa" in three different typefaces, and a 2×2 grid of round color swatches (white, grey, dark grey, #FF5A1F).
-Below, light-grey text on two lines: "You don't have time to learn Premiere Pro or CapCut." and "You don't need to."
+Below, light-grey text on two lines: "Learning Premiere Pro or CapCut isn't your job." and "Running your business is."
 Footer row: on the left, a small rounded #FF5A1F square icon with a white sparkle, next to two lines of text: "Mia" (white, bold) and "by Studiv" (grey, small). On the right, a dark rounded pill with a small shield icon and grey text: "7-day money-back guarantee".
 Render all text exactly as written, no other text.
 ```
@@ -186,11 +186,11 @@ Render all text exactly as written, no other text.
 The reference image on this page is a competitor ad. Match its layout, spacing, typography and polish as closely as possible, but do not copy its text, logo, brand name, footer or green color, and never use the face or body of the person in it. The face and text in the reference are pixelated on purpose: never recreate, guess or restore that person or any of that text; the result must not look like them. Use only the text below.
 The person is ALEX, the same fictional American content creator as in M1-A-02 and M1-A-03 (same face, hair, dark t-shirt and dim home-studio room): a man in his early 30s, light-brown short hair, light stubble, friendly expressive face. He must look like an ordinary real person and must not resemble any real or famous person.
 Vertical 4:5 graphic ad, near-black background with a subtle grain and a soft dark-orange glow.
-Big bold headline at the top-left on two lines: "You film it." (white) and "AI does the rest." (#FF5A1F).
-Left side: a dark rounded app panel. Top part of the panel: a large video frame of ALEX talking to camera at a podcast microphone, warm window light, photorealistic, like a paused frame from his video. Bottom part of the panel: a compact video-editing timeline with a header row "Timeline" on the left and "Runtime" with a large #FF5A1F "1:20" on the right, a thin #FF5A1F playhead line, and four tracks labeled "Video", "Captions", "Style", "Graphics". The Captions track shows small word chips "captions" "timed" "to" "every" "word".
+Big bold headline at the top-left on two lines: "Hit record." (white) and "Mia does the editing." (#FF5A1F).
+Left side: a dark rounded app panel. Top part of the panel: a large video frame of ALEX talking to camera at a podcast microphone, warm window light, photorealistic, like a paused frame from his video. Bottom part of the panel: a compact video-editing timeline with a header row "Timeline" on the left and "Runtime" with a large #FF5A1F "1:20" on the right, a thin #FF5A1F playhead line, and four tracks labeled "Video", "Captions", "Style", "Graphics". The Captions track shows small word chips "synced" "to" "your" "voice".
 Right side: a vertical list of four items. A thin #FF5A1F bracket line runs down the left of the list, with a small dot connecting each item to its track in the timeline. Each item has a bold white title and a smaller grey line under it:
-"Bad takes" / "and pauses, cut out"
-"Captions" / "timed to every word"
+"Pauses & retakes" / "removed automatically"
+"Word-by-word captions" / "synced to your voice"
 "Your look" / "fonts and colors applied"
 "5 versions" / "16:9, 9:16, 1:1 + covers"
 Below the panel, text on two lines: "You talk. AI handles every layer." (light grey) and "No timeline skills needed." (white, bold).
@@ -208,7 +208,7 @@ At the top, huge bold white text in quotation marks on two lines, each line cros
 Below, big bold text on two lines: "Not when you" (white) and "just say it." (#FF5A1F).
 A row of three dark rounded cards. Each card has a simple icon at the top, a bold white title and a small grey line:
 Card 1: play-button icon, "Drop in your clip", "Bad takes and all."
-Card 2: chat-bubble icon, "Say what you want", "In plain words."
+Card 2: chat-bubble icon, "Say what you want", "In your own words."
 Card 3: check-mark icon, "Get your first cut", "In about a minute."
 Below the cards, light-grey text: "No timeline. No keyframes. No export settings."
 Footer row: on the left, a small rounded #FF5A1F square icon with a white sparkle, next to two lines of text: "Mia" (white, bold) and "by Studiv" (grey, small). On the right, a dark rounded pill with a small shield icon and grey text: "$59 once · 7-day money-back guarantee".
@@ -245,8 +245,8 @@ Vertical 4:5 image, cinematic and realistic, like a candid photo. A content crea
 ```
 The person is a fictional American content creator (call him ALEX): a man in his early 30s, light-brown short hair, light stubble, friendly and expressive face, plain dark t-shirt. He must look like an ordinary real person, not a model, and must not resemble any real or famous person. The reference image on this page is a competitor ad. Recreate its scene around ALEX: a similar background, room, lighting, camera angle and framing (a dim home studio, warm window light, a podcast microphone in front of him, talking to camera), and copy its caption-bar layout, size and position. The face and text in the reference image are pixelated on purpose. Never recreate, guess or restore the person in the reference image: do not use their face, hair, body, tattoos or jewelry, and the result must not look like them. Do not use or guess any text from the reference image; use only the text written in this prompt, and do not copy its brand, logo or green color.
 Make it vertical 4:5 and photorealistic, like a paused frame from a talking-head video, not a polished studio portrait. Add two caption bars just below his chin, centered, styled like short-video captions with rounded corners:
-Bar 1: white background, bold black text: "If you still edit every video yourself,"
-Bar 2: #FF5A1F background, bold white text: "you're doing it the hard way."
+Bar 1: white background, bold black text: "Still cutting every pause by hand?"
+Bar 2: #FF5A1F background, bold white text: "There's a faster way now."
 No other text, no logos, no watermarks.
 ```
 
@@ -256,8 +256,8 @@ No other text, no logos, no watermarks.
 ```
 The person is a fictional American content creator (call him ALEX): a man in his early 30s, light-brown short hair, light stubble, friendly and expressive face, plain dark t-shirt. He must look like an ordinary real person, not a model, and must not resemble any real or famous person. The reference image on this page is a competitor ad. Recreate its scene around ALEX: a similar background, room, lighting, camera angle and framing (a dim home studio, warm window light, a podcast microphone in front of him, talking to camera), and copy its caption-bar layout, size and position. The face and text in the reference image are pixelated on purpose. Never recreate, guess or restore the person in the reference image: do not use their face, hair, body, tattoos or jewelry, and the result must not look like them. Do not use or guess any text from the reference image; use only the text written in this prompt, and do not copy its brand, logo or green color.
 Make it vertical 4:5 and photorealistic, like a paused frame from a talking-head video, not a polished studio portrait. Add two caption bars just below his chin, centered, styled like short-video captions with rounded corners:
-Bar 1: white background, bold black text: "If you're tired of editing your own videos,"
-Bar 2: #FF5A1F background, bold white text: "let AI do it."
+Bar 1: white background, bold black text: "Hate the editing part?"
+Bar 2: #FF5A1F background, bold white text: "Hand it to AI."
 No other text, no logos, no watermarks.
 ```
 
