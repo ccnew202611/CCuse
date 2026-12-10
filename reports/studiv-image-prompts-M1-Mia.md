@@ -129,15 +129,17 @@ Clean, modern, fintech-style layout with lots of space. Render all text exactly 
 上傳：`M1-B-02_ref_simone_i004.jpg`
 
 ```
-The attached image is a reference ad. Match its layout, spacing, typography and polish, but do not copy its text, logo, brand name or green color. Use only the text below.
-Vertical 4:5 graphic ad, near-black background (#111111) with a soft dark glow. Huge bold white sans-serif text stacked on the left, four lines:
-"One"
-"payment."
-"No monthly"
-"fee."
-The word "monthly" is in #FF5A1F with a strikethrough line across it.
-Below, smaller grey text: "$59 once. Unlimited re-edits. Yours to keep."
-Footer in small white text: "Studiv · Mia   |   7-day money-back guarantee".
+The reference image on this page is a competitor ad. Match its layout, spacing, typography and polish as closely as possible, but do not copy its logo, brand name, footer text or green color. Use only the text below.
+Vertical 4:5 graphic ad, near-black background (#111111) with a subtle grain and a soft dark-orange glow near the bottom.
+Huge bold sans-serif headline, left-aligned, stacked on six lines:
+"One" (white)
+"payment." (white)
+"Lifetime" (white)
+"access." (white)
+"No /month" — "No" in #FF5A1F; "/month" in grey, smaller and thinner, with a thin red strikethrough line across it, like a crossed-out price suffix
+"subscription." (#FF5A1F)
+Below, smaller light-grey text on two lines: "$59 once. Use it on every video you make." and "Free updates for life."
+Footer row: on the left, a small rounded #FF5A1F square icon with a white sparkle, next to two lines of text: "Mia" (white, bold) and "by Studiv" (grey, small). On the right, a dark rounded pill with a small shield icon and grey text: "7-day money-back guarantee".
 Minimal, typographic, lots of negative space. Render all text exactly as written, no other text.
 ```
 
