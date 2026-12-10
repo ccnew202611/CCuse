@@ -112,15 +112,17 @@ No other text, no logos, no watermarks.
 上傳：`M1-B-01_ref_yonko_i000.jpg`
 
 ```
-The attached image is a reference ad. Match its layout, spacing, typography and polish, but do not copy its text, logo, brand name or lime-green color. Use only the text below.
-Vertical 4:5 graphic ad, warm off-white background (#F6F3EE) with a faint grid. Top-left small grey label: "What editing really costs".
-Large bold black math line: "10 videos × $150 ="
-Below it, a very large number "$1,500" with a thick red strikethrough line, and small grey text "every single month".
-Small grey word "or" in between.
-Then a bold card with #FF5A1F background and rounded corners containing white text: large "$59" and smaller "AI video editor. One payment."
-At the bottom, a black pill-shaped bar with white text: "Pays for itself on the first video."
-Tiny footer: "Studiv · Mia   |   7-day money-back guarantee".
-Clean, modern, fintech-style layout. Render all text exactly as written, no other text.
+The reference image on this page is a competitor ad. Match its layout, spacing, typography and polish as closely as possible, but do not copy its logo, brand name, currency or lime-green color. Use only the text below.
+Vertical 4:5 graphic ad, warm off-white background (#F6F3EE) with a faint grid and a soft orange glow in the lower right.
+Top-left: a small #FF5A1F square icon and the text "Studiv Mia".
+Grey text: "25 videos × $50 an editor"
+Below it, a huge black number "$1,250" with a thick red strikethrough line.
+Small grey text: "every single month"
+Small grey italic text: "...or"
+A rounded card with #FF5A1F background and a soft shadow, left-aligned, containing white text: small "Studiv Mia", huge "$59", and smaller "One payment. No subscription."
+Lower down, a wide black rounded bar with white text: "One month of editor bills pays for this " followed by "21 times over." in #FF5A1F.
+Under it, a small black pill with a #FF5A1F dot and white text: "7-day money-back guarantee".
+Clean, modern, fintech-style layout with lots of space. Render all text exactly as written, no other text.
 ```
 
 ### M1-B-02｜一次付清，沒有月費｜主測
