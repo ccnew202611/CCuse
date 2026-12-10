@@ -2,7 +2,7 @@
 
 日期：2026-12-10　｜　強調色先用 `#FF5A1F`　｜　落地頁：https://www.studiv.io/courses/ai-video-editing
 
-編碼規則和 Mia 那份相同，`K1` = AI 剪輯課程第 1 批。課程素材全部只用落地頁上的真實資訊：$79（原價 $149）、5 個模組 17 堂課、8 階段流程、每支片 4 小時 → 60 分鐘、200K+ 訂閱、120+ 支影片。課程退款條件還沒確認，所以圖上不寫保證。
+編碼規則和 Mia 那份相同，`K1` = AI 剪輯課程第 1 批。課程素材全部只用落地頁上的真實資訊：$79（原價 $149）、5 個模組 17 堂課、8 階段流程、每支片 4 小時 → 60 分鐘、200K+ 訂閱、120+ 支影片、7 天退款保證。每張圖底部都帶「7 天退款保證」。
 
 廣告組：`K1-A｜學專業剪法`（第 1 群：會用 AI 但剪不好）、`K1-B｜創辦人背書`（第 2 群：自己剪片的創作者）、`K1-C｜接更多案`（第 3 群，另開廣告系列）、`K1-R｜限時方案`（再行銷，只投看過落地頁沒買的人）。
 
@@ -32,7 +32,7 @@ Vertical 4:5 graphic ad, near-black background with a soft dark glow. Big bold w
 Second line in #FF5A1F: "It just can't edit well."
 Below, a row of three small dark rounded cards, each with a simple icon and a short label: "The cuts", "The pacing", "The captions".
 Under the cards, small grey text: "Learn the 8-stage AI editing pipeline behind 120+ videos."
-Footer in small white text: "Studiv · AI Video Editing course".
+Footer in small white text: "Studiv · AI Video Editing course   |   7-day money-back guarantee".
 Minimal and typographic. Render all text exactly as written, no other text.
 ```
 
@@ -46,7 +46,7 @@ A very large number "4 hours" in black with a thick red strikethrough line.
 Small grey word "now" below it.
 Then a bold card with #FF5A1F background and rounded corners containing white text: large "60 minutes" and smaller "with the AI editing pipeline".
 At the bottom, a black pill-shaped bar with white text: "5 modules. 17 lessons. Learn it once."
-Tiny footer: "Studiv · AI Video Editing course".
+Tiny footer: "Studiv · AI Video Editing course   |   7-day money-back guarantee".
 Clean, modern layout. Render all text exactly as written, no other text.
 ```
 
@@ -72,7 +72,7 @@ Three huge bold numbers stacked on the left, each with a small grey caption unde
 "120+" (white), caption "videos edited with AI"
 "60 min" (#FF5A1F), caption "per video, down from 4 hours"
 At the bottom, a small round avatar of Ethan cropped from his photo (keep his face exactly) and the text "Ethan · Course creator".
-Footer in small white text: "Studiv · AI Video Editing course".
+Footer in small white text: "Studiv · AI Video Editing course   |   7-day money-back guarantee".
 Render all text exactly as written, no other text.
 ```
 
@@ -110,7 +110,7 @@ Vertical 4:5 graphic ad, near-black background with a soft dark glow. Huge bold 
 "the ones who don't."
 The words "use AI" are in #FF5A1F.
 Below, smaller grey text: "Learn the AI editing pipeline. 4 hours of editing down to 60 minutes."
-Footer in small white text: "Studiv · AI Video Editing course".
+Footer in small white text: "Studiv · AI Video Editing course   |   7-day money-back guarantee".
 Minimal, typographic, lots of negative space. Render all text exactly as written, no other text.
 ```
 
@@ -124,7 +124,7 @@ Two receipt-style cards stacked:
 Card 1 (white, with a small grey "BEFORE" tag): lines "Rough cut", "Captions", "Revisions", total "4 hours".
 Card 2 (#FF5A1F background, white text, with a small "AFTER" tag): the same three lines, total "60 minutes".
 At the bottom, a black pill-shaped bar with white text: "Same quality. More clients."
-Tiny footer: "Studiv · AI Video Editing course".
+Tiny footer: "Studiv · AI Video Editing course   |   7-day money-back guarantee".
 Render all text exactly as written, no other text.
 ```
 
@@ -137,7 +137,7 @@ Vertical 4:5 image. Background: a slightly blurred, casual photo of a home desk 
 At the top, a realistic direct-message chat bubble (white, rounded, with a small generic grey avatar circle and no name) that says: "Hey! Here's my product. I need an ad for it."
 Below, huge bold white text with a soft shadow: "Can you deliver it today?"
 At the bottom, smaller white text: "Learn the AI editing pipeline. 5 modules, 17 lessons."
-Footer: "Studiv · AI Video Editing course".
+Footer: "Studiv · AI Video Editing course   |   7-day money-back guarantee".
 Render all text exactly as written, no real brand names, no other text.
 ```
 
@@ -152,7 +152,7 @@ Second line in #FF5A1F: "is $79 right now."
 Small grey text: "Regular price $149."
 A 2×2 grid of small dark rounded boxes, each with a check mark: "5 modules", "17 lessons", "8-stage pipeline", "One payment".
 A wide #FF5A1F button-style bar with white text: "See the course".
-Footer in small white text: "Studiv · AI Video Editing course".
+Footer in small white text: "Studiv · AI Video Editing course   |   7-day money-back guarantee".
 Render all text exactly as written, no other text.
 ```
 
