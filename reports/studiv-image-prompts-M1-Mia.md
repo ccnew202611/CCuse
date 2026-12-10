@@ -179,22 +179,23 @@ Footer row: on the left, a small rounded #FF5A1F square icon with a white sparkl
 Render all text exactly as written, no other text.
 ```
 
-### M1-C-02｜你說一句 AI 剪好｜主測
+### M1-C-02｜你拍 AI 剪（ALEX 畫面＋時間軸）｜主測
 上傳：`M1-C-02_ref_simone_i012.jpg`
 
 ```
-The reference image on this page is a competitor ad. Match its layout, spacing, typography and polish as closely as possible, but do not copy its text, logo, brand name, footer, currency or green color. Use only the text below.
+The reference image on this page is a competitor ad. Match its layout, spacing, typography and polish as closely as possible, but do not copy its text, logo, brand name, footer or green color, and never use the face or body of the person in it. Use only the text below.
+The person is ALEX, the same fictional American content creator as in M1-A-02 and M1-A-03 (same face, hair, dark t-shirt and dim home-studio room): a man in his early 30s, light-brown short hair, light stubble, friendly expressive face. He must look like an ordinary real person and must not resemble any real or famous person.
 Vertical 4:5 graphic ad, near-black background with a subtle grain and a soft dark-orange glow.
-Big bold headline at the top-left on two lines: "You say it." (white) and "AI edits it." (#FF5A1F).
-Left side: a dark rounded app panel. Inside, a chat message bubble from the user: "Cut the pauses, add captions, make it punchy." Below it, a small status line with a #FF5A1F check mark: "Done. First cut in about a minute." Under that, a simple dark video-editing timeline with four tracks labeled "Video", "Captions", "Music", "Graphics", each track filled in automatically.
-Right side: a vertical list of four items, each connected to the panel by a thin #FF5A1F line, each with a bold white title and a smaller grey line under it:
+Big bold headline at the top-left on two lines: "You film it." (white) and "AI does the rest." (#FF5A1F).
+Left side: a dark rounded app panel. Top part of the panel: a large video frame of ALEX talking to camera at a podcast microphone, warm window light, photorealistic, like a paused frame from his video. Bottom part of the panel: a compact video-editing timeline with a header row "Timeline" on the left and "Runtime" with a large #FF5A1F "1:20" on the right, a thin #FF5A1F playhead line, and four tracks labeled "Video", "Captions", "Style", "Graphics". The Captions track shows small word chips "captions" "timed" "to" "every" "word".
+Right side: a vertical list of four items. A thin #FF5A1F bracket line runs down the left of the list, with a small dot connecting each item to its track in the timeline. Each item has a bold white title and a smaller grey line under it:
 "Bad takes" / "and pauses, cut out"
-"Captions" / "on every word"
+"Captions" / "timed to every word"
 "Your look" / "fonts and colors applied"
 "5 versions" / "16:9, 9:16, 1:1 + covers"
-Below, light-grey text: "You never touch the timeline. No editing skills needed."
+Below the panel, text on two lines: "You talk. AI handles every layer." (light grey) and "No timeline skills needed." (white, bold).
 Footer row: on the left, a small rounded #FF5A1F square icon with a white sparkle, next to two lines of text: "Mia" (white, bold) and "by Studiv" (grey, small). On the right, a dark rounded pill with a small shield icon and grey text: "7-day money-back guarantee".
-Render all text exactly as written, no other text. No people in the image.
+Render all text exactly as written, no other text.
 ```
 
 ### M1-C-03｜「太複雜」被反駁｜主測
