@@ -143,58 +143,75 @@ Footer row: on the left, a small rounded #FF5A1F square icon with a white sparkl
 Minimal, typographic, lots of negative space. Render all text exactly as written, no other text.
 ```
 
-### M1-B-03｜一年花多少在 AI 訂閱｜主測
+### M1-B-03｜兩張 AI 帳單，二選一｜主測
 上傳：`M1-B-03_ref_yonko_i004.jpg`
 
 ```
-The attached image is a reference ad. Match its receipt-card style, spacing, typography and polish, but do not copy its text, logo, brand name, currency or lime-green color. Use only the text below.
-Vertical 4:5 graphic ad, warm off-white background with a faint grid. Headline in bold black at the top: "How much did you spend on AI subscriptions this year?"
-In the middle, a messy stack of overlapping receipt-style cards, each showing one generic line: "Monthly plan  $29.99", "Pro plan  $49.00", "Renewal  $19.99" (no brand names, no logos).
-On top of the stack, one clean card with #FF5A1F background and white bold text: "$59. Once." and smaller "AI video editor. No monthly fee."
-Footer: "Studiv · Mia   |   7-day money-back guarantee".
-Render all text exactly as written, no real company names, no other text.
+The reference image on this page is a competitor ad. Match its layout, spacing, typography and polish as closely as possible, but do not copy its text, logo, brand name, footer, currency or lime-green color. Use only the text below.
+Vertical 4:5 graphic ad, warm off-white background (#F6F3EE) with a faint grid.
+Top-left: a small #FF5A1F square icon.
+Big bold black headline on two lines: "Two AI bills." and "Pick one." — "Pick one." has a #FF5A1F highlighter stroke behind it.
+Card 1: a white receipt-style card with a small grey monospace label "AI EDITING APP · MONTHLY" and a small red "DUE" stamp in the corner. Rows, label on the left and value on the right: "Monthly plan" "$29/mo", "Next bill" "in 30 days", and a bold total row "Year one" "$348".
+Card 2: the same receipt style but with #FF5A1F background and white text, label "STUDIV MIA" and a small white "PAID" stamp. Rows: "AI video editor" "$59", "Updates" "free for life", "Next bill" "never", and a bold total row "Total" "$59 once".
+Below the cards, a wide black rounded bar with white text: "Already pay for ChatGPT, Claude, Gemini or Grok? " followed by "Mia works there too." in #FF5A1F.
+Under it, a small black pill with a #FF5A1F dot and white text: "Mia by Studiv · 7-day money-back guarantee".
+Tiny grey text at the very bottom: "*Example monthly plan for comparison."
+Clean, modern, fintech-style layout. Render all text exactly as written, no other text.
 ```
 
 ---
 
 ## 六、C 組：不用學
 
-### M1-C-01｜老闆版：不用會剪輯｜主測
+### M1-C-01｜給老闆：不用會剪輯｜主測
 上傳：`M1-C-01_ref_simone_i010.jpg`
 
 ```
-The attached image is a reference ad. Match its layout, spacing, typography and polish, but do not copy its logo, brand name, footer or green color. Use only the text below.
-Vertical 4:5 graphic ad, near-black background with a soft dark glow. Small rounded label at the top-left in #FF5A1F: "For business owners".
-Big bold white headline: "Professional videos."
-Second line in #FF5A1F: "No editing skills needed."
-Below, a clean chat-style input box (dark grey, rounded) with the typed text "Make it look like my brand." and a small round #FF5A1F send button.
-Under the box, three font samples "Aa  Aa  Aa" in different typefaces and a small grid of round color swatches.
-Footer: "Studiv · Mia   |   Runs in your browser".
-Minimal UI style, flat design. Render all text exactly as written, no other text.
+The reference image on this page is a competitor ad. Match its layout, spacing, typography and polish as closely as possible, but do not copy its text, logo, brand name, footer, currency or green color. Use only the text below.
+Vertical 4:5 graphic ad, near-black background with a subtle grain and a soft dark-orange glow.
+Small rounded outlined label at the top-left, #FF5A1F text: "For business owners".
+Huge bold white headline on two lines: "Professional" "videos."
+Next line, large bold #FF5A1F text: "No editing skills needed."
+Below, a wide dark rounded input box with a thin #FF5A1F border, a "+" on the left, the typed text "Make it look like my brand." with a blinking cursor, and a round #FF5A1F send button with a white arrow.
+Under it, a dark rounded panel with three large font samples "Aa", "Aa", "Aa" in three different typefaces, and a 2×2 grid of round color swatches (white, grey, dark grey, #FF5A1F).
+Below, light-grey text on two lines: "You don't have time to learn Premiere Pro or CapCut." and "You don't need to."
+Footer row: on the left, a small rounded #FF5A1F square icon with a white sparkle, next to two lines of text: "Mia" (white, bold) and "by Studiv" (grey, small). On the right, a dark rounded pill with a small shield icon and grey text: "7-day money-back guarantee".
+Render all text exactly as written, no other text.
 ```
 
-### M1-C-02｜不用學剪輯（時間軸 vs 一句話）｜主測
+### M1-C-02｜你說一句 AI 剪好｜主測
 上傳：`M1-C-02_ref_simone_i012.jpg`
 
 ```
-The attached image is a reference ad. Match its dark style, spacing, typography and the look of its editing-timeline graphic, but do not copy its text, person, logo, brand name or green color. Use only the text below.
-Vertical 4:5 graphic ad, near-black background. Bold white headline at the top: "You don't have to"; second line in #FF5A1F: "learn video editing."
-Left half: a complicated professional video editing timeline with many tracks, keyframes and tiny buttons, greyed out and crossed out with a big red X.
-Right half: one simple chat bubble that says "Cut the pauses. Add captions." and below it a small #FF5A1F badge that says "Done."
-Footer: "Studiv · Mia   |   First cut in about a minute".
-Clean, flat UI style. Render all text exactly as written, no other text.
+The reference image on this page is a competitor ad. Match its layout, spacing, typography and polish as closely as possible, but do not copy its text, logo, brand name, footer, currency or green color. Use only the text below.
+Vertical 4:5 graphic ad, near-black background with a subtle grain and a soft dark-orange glow.
+Big bold headline at the top-left on two lines: "You say it." (white) and "AI edits it." (#FF5A1F).
+Left side: a dark rounded app panel. Inside, a chat message bubble from the user: "Cut the pauses, add captions, make it punchy." Below it, a small status line with a #FF5A1F check mark: "Done. First cut in about a minute." Under that, a simple dark video-editing timeline with four tracks labeled "Video", "Captions", "Music", "Graphics", each track filled in automatically.
+Right side: a vertical list of four items, each connected to the panel by a thin #FF5A1F line, each with a bold white title and a smaller grey line under it:
+"Bad takes" / "and pauses, cut out"
+"Captions" / "on every word"
+"Your look" / "fonts and colors applied"
+"5 versions" / "16:9, 9:16, 1:1 + covers"
+Below, light-grey text: "You never touch the timeline. No editing skills needed."
+Footer row: on the left, a small rounded #FF5A1F square icon with a white sparkle, next to two lines of text: "Mia" (white, bold) and "by Studiv" (grey, small). On the right, a dark rounded pill with a small shield icon and grey text: "7-day money-back guarantee".
+Render all text exactly as written, no other text. No people in the image.
 ```
 
-### M1-C-03｜No timeline 字卡｜主測
+### M1-C-03｜「太複雜」被反駁｜主測
 上傳：`M1-C-03_ref_simone_i030.jpg`
 
 ```
-The attached image is a reference ad. Match its layout (big headline on top, a row of three small cards below), spacing, typography and polish, but do not copy its text, logo, brand name or green color. Use only the text below.
-Vertical 4:5 graphic ad, near-black background. Huge bold white text on two lines: "No timeline." "No keyframes."
-Third line in #FF5A1F: "Just say what you want."
-Below, a row of three small dark rounded cards, each with a simple icon and a short label: "Cut the pauses", "Add captions", "Make it punchy".
-Footer: "Studiv · Mia   |   $59 once".
-Minimal and typographic. Render all text exactly as written, no other text.
+The reference image on this page is a competitor ad. Match its layout, spacing, typography and polish as closely as possible, but do not copy its text, logo, brand name, footer, currency or green color. Use only the text below.
+Vertical 4:5 graphic ad, near-black background with a subtle grain and a soft dark-orange glow.
+At the top, huge bold white text in quotation marks on two lines, each line crossed out with a thick red strikethrough: "“AI editing is" and "too complicated.”"
+Below, big bold text on two lines: "Not when you" (white) and "just say it." (#FF5A1F).
+A row of three dark rounded cards. Each card has a simple icon at the top, a bold white title and a small grey line:
+Card 1: play-button icon, "Drop in your clip", "Bad takes and all."
+Card 2: chat-bubble icon, "Say what you want", "In plain words."
+Card 3: check-mark icon, "Get your first cut", "In about a minute."
+Below the cards, light-grey text: "No timeline. No keyframes. No export settings."
+Footer row: on the left, a small rounded #FF5A1F square icon with a white sparkle, next to two lines of text: "Mia" (white, bold) and "by Studiv" (grey, small). On the right, a dark rounded pill with a small shield icon and grey text: "$59 once · 7-day money-back guarantee".
+Render all text exactly as written, no other text.
 ```
 
 ---
