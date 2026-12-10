@@ -151,6 +151,7 @@ The reference image on this page is a competitor ad. Match its layout, spacing, 
 Vertical 4:5 graphic ad, warm off-white background (#F6F3EE) with a faint grid.
 Top-left: a small #FF5A1F square icon.
 Big bold black headline on two lines: "Two AI bills." and "Pick one." — "Pick one." has a #FF5A1F highlighter stroke behind it.
+Layout, top to bottom, exactly like the reference: headline at the top-left, then two full-width cards stacked vertically (not overlapping, not tilted), then a black bar, then a small pill.
 Card 1: a white receipt-style card with a small grey monospace label "AI EDITING APP · MONTHLY" and a small red "DUE" stamp in the corner. Rows, label on the left and value on the right: "Monthly plan" "$29/mo", "Next bill" "in 30 days", and a bold total row "Year one" "$348".
 Card 2: the same receipt style but with #FF5A1F background and white text, label "STUDIV MIA" and a small white "PAID" stamp. Rows: "AI video editor" "$59", "Updates" "free for life", "Next bill" "never", and a bold total row "Total" "$59 once".
 Below the cards, a wide black rounded bar with white text: "Already pay for ChatGPT, Claude, Gemini or Grok? " followed by "Mia works there too." in #FF5A1F.
