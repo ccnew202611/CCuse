@@ -1,30 +1,30 @@
-# Studiv 第一批圖片素材：編碼、對標原圖與完整提示詞（W1）
+# Studiv Mia 工具第一批圖片素材：編碼、對標原圖與完整提示詞（M1，Mia 工具）
 
 日期：2026-12-10　｜　強調色先用 `#FF5A1F`，有品牌主色就全部替換
 
-順序和簡報「第一批：4 個廣告組」完全一致；每張都附一張對標原圖，放在 `studiv-image-prompts-W1-refs/` 資料夾，檔名開頭就是編碼（例如 `W1-B-01_ref_yonko_i000.jpg`）。
+順序和簡報「第一批：4 個廣告組」完全一致；每張都附一張對標原圖，放在 `studiv-image-prompts-M1-refs/` 資料夾，檔名開頭就是編碼（例如 `M1-B-01_ref_yonko_i000.jpg`）。
 
 ---
 
 ## 一、編碼規則
 
-**格式：`W1-A-01-F`**
+**格式：`M1-A-01-F`**
 
 | 位置 | 意思 | 可用值 |
 |---|---|---|
-| `W1` | 第幾批素材 | W1、W2、W3… |
+| `M1` | 產品＋第幾批 | M1 = Mia 工具第 1 批；K1 = AI 剪輯課程第 1 批 |
 | `A` | 廣告組（賣點） | A 省時間／B 省錢／C 不用學／D 成品夠好 |
 | `01` | 組內第幾張 | 01–03 主測，04 以後備用 |
 | `F` / `S` | 尺寸 | F = 4:5 動態消息（Feed）／S = 9:16 限時動態、Reels（Story） |
 
-**重生的版本**：在後面加 `v2`、`v3`，例如 `W1-B-01-F-v2`。
+**重生的版本**：在後面加 `v2`、`v3`，例如 `M1-B-01-F-v2`。
 
 **同一個編碼用在三個地方：**
-1. 圖片檔名：`W1-B-01-F.png`
-2. Meta 廣告名稱：`W1-B-01｜帳單算式｜省錢`（同一則廣告放 F、S 兩個尺寸，所以廣告名稱不帶 F/S）
+1. 圖片檔名：`M1-B-01-F.png`
+2. Meta 廣告名稱：`M1-B-01｜帳單算式｜省錢`（同一則廣告放 F、S 兩個尺寸，所以廣告名稱不帶 F/S）
 3. 最後的復盤表
 
-廣告組名稱：`W1-A｜省時間`、`W1-B｜省錢`、`W1-C｜不用學`、`W1-D｜成品夠好`
+廣告組名稱：`M1-A｜省時間`、`M1-B｜省錢`、`M1-C｜不用學`、`M1-D｜成品夠好`
 
 ---
 
@@ -32,21 +32,21 @@
 
 | 編碼 | 簡報裡的名稱 | 狀態 | 對標原圖（排名＝該廣告主在投廣告的曝光排名） | 原圖檔 |
 |---|---|---|---|---|
-| W1-A-01 | I2 深夜情緒圖 | 主測 | Simone 第 8/294 名，廣告 1789781302074070 | `W1-A-01_ref_simone_i002.jpg` |
-| W1-A-02 | I8 大實話人像：剪輯最無聊 | 主測 | Simone 第 58/294 名，廣告 995834943071307 | `W1-A-02_ref_simone_i016.jpg` |
-| W1-A-03 | I8 大實話人像：Stop editing | 主測 | Simone 第 77/294 名，廣告 1999606797373288 | `W1-A-03_ref_simone_i020.jpg` |
-| W1-B-01 | I4 帳單算式 | 主測 | Yonko 第 3/67 名（跑 57 天），廣告 1575925143805117 | `W1-B-01_ref_yonko_i000.jpg` |
-| W1-B-02 | I3 一次付清 | 主測 | Simone 第 9/294 名，廣告 1605657198250680 | `W1-B-02_ref_simone_i004.jpg` |
-| W1-B-03 | 一年花多少在 AI 訂閱 | 主測 | Yonko 第 8/67 名（跑 57 天），廣告 1566765765134723 | `W1-B-03_ref_yonko_i004.jpg` |
-| W1-C-01 | I6 老闆版 | 主測 | Simone 第 38/294 名，廣告 1723919292462387 | `W1-C-01_ref_simone_i010.jpg` |
-| W1-C-02 | You don't have to learn editing | 主測 | Simone 第 44/294 名，廣告 2153597295279156 | `W1-C-02_ref_simone_i012.jpg` |
-| W1-C-03 | No timeline 字卡 | 主測 | Simone 第 148/294 名，廣告 1645214070736737 | `W1-C-03_ref_simone_i030.jpg` |
-| W1-D-01 | I1 Can you tell | 主測 | Simone 第 5/294 名，廣告 999244562704485 | `W1-D-01_ref_simone_i000.jpg` |
-| W1-D-02 | I7 我拍 AI 剪 | 主測 | Simone 第 44/294 名，廣告 2153597295279156 | `W1-D-02_ref_simone_i012.jpg` |
-| W1-D-03 | 5 種風格並排 | 主測 | Simone 第 148/294 名，廣告 1645214070736737 | `W1-D-03_ref_simone_i030.jpg` |
-| W1-A-04 | 深夜情緒圖（寫實版） | 備用 | 同 A-01 | `W1-A-04_ref_simone_i002.jpg` |
-| W1-A-05 | 大實話人像：還在自己剪就落後了 | 備用 | Simone 第 57/294 名，廣告 28842337848770674 | `W1-A-05_ref_simone_i014.jpg` |
-| W1-A-06 | 大實話人像：拍幾分鐘、剪幾小時 | 備用 | Simone 第 144/294 名，廣告 5863418943882335 | `W1-A-06_ref_simone_i028.jpg` |
+| M1-A-01 | I2 深夜情緒圖 | 主測 | Simone 第 8/294 名，廣告 1789781302074070 | `M1-A-01_ref_simone_i002.jpg` |
+| M1-A-02 | I8 大實話人像：剪輯最無聊 | 主測 | Simone 第 58/294 名，廣告 995834943071307 | `M1-A-02_ref_simone_i016.jpg` |
+| M1-A-03 | I8 大實話人像：Stop editing | 主測 | Simone 第 77/294 名，廣告 1999606797373288 | `M1-A-03_ref_simone_i020.jpg` |
+| M1-B-01 | I4 帳單算式 | 主測 | Yonko 第 3/67 名（跑 57 天），廣告 1575925143805117 | `M1-B-01_ref_yonko_i000.jpg` |
+| M1-B-02 | I3 一次付清 | 主測 | Simone 第 9/294 名，廣告 1605657198250680 | `M1-B-02_ref_simone_i004.jpg` |
+| M1-B-03 | 一年花多少在 AI 訂閱 | 主測 | Yonko 第 8/67 名（跑 57 天），廣告 1566765765134723 | `M1-B-03_ref_yonko_i004.jpg` |
+| M1-C-01 | I6 老闆版 | 主測 | Simone 第 38/294 名，廣告 1723919292462387 | `M1-C-01_ref_simone_i010.jpg` |
+| M1-C-02 | You don't have to learn editing | 主測 | Simone 第 44/294 名，廣告 2153597295279156 | `M1-C-02_ref_simone_i012.jpg` |
+| M1-C-03 | No timeline 字卡 | 主測 | Simone 第 148/294 名，廣告 1645214070736737 | `M1-C-03_ref_simone_i030.jpg` |
+| M1-D-01 | I1 Can you tell | 主測 | Simone 第 5/294 名，廣告 999244562704485 | `M1-D-01_ref_simone_i000.jpg` |
+| M1-D-02 | I7 我拍 AI 剪 | 主測 | Simone 第 44/294 名，廣告 2153597295279156 | `M1-D-02_ref_simone_i012.jpg` |
+| M1-D-03 | 5 種風格並排 | 主測 | Simone 第 148/294 名，廣告 1645214070736737 | `M1-D-03_ref_simone_i030.jpg` |
+| M1-A-04 | 深夜情緒圖（寫實版） | 備用 | 同 A-01 | `M1-A-04_ref_simone_i002.jpg` |
+| M1-A-05 | 大實話人像：還在自己剪就落後了 | 備用 | Simone 第 57/294 名，廣告 28842337848770674 | `M1-A-05_ref_simone_i014.jpg` |
+| M1-A-06 | 大實話人像：拍幾分鐘、剪幾小時 | 備用 | Simone 第 144/294 名，廣告 5863418943882335 | `M1-A-06_ref_simone_i028.jpg` |
 
 C-02／C-03 在簡報裡沒有專屬對標，這裡配的是版式最接近的 Simone 圖：C-02 用它的「人像＋時間軸」排法，C-03 用它的「大字標題＋下方 3 格」排法。
 
@@ -68,22 +68,22 @@ Same design and same text, now as a vertical 9:16 image. Keep all important text
 Fix the text. It must read exactly: "（把正確的那句英文貼在這裡）". Change nothing else.
 ```
 
-5. 下載後用編碼改檔名，例如 `W1-A-01-F.png`、`W1-A-01-S.png`。
+5. 下載後用編碼改檔名，例如 `M1-A-01-F.png`、`M1-A-01-S.png`。
 
 ---
 
 ## 四、A 組：省時間
 
-### W1-A-01｜深夜情緒圖（3D 動畫，跟對標同風格）｜主測
-上傳：`W1-A-01_ref_simone_i002.jpg`
+### M1-A-01｜深夜情緒圖（3D 動畫，跟對標同風格）｜主測
+上傳：`M1-A-01_ref_simone_i002.jpg`
 
 ```
 The attached image is a reference ad. Use it only for style, lighting, composition and quality. Create a new, original scene: do not copy the character, room or details one to one.
 Vertical 4:5 image in a 3D animated film style, soft cinematic lighting, expressive character. A content creator in his late 20s wearing a grey hoodie has fallen asleep with his head on the keyboard at a home desk late at night. The monitor glows with a video editing timeline full of clips and audio waveforms. Warm desk lamp, three empty coffee cups, crumpled sticky notes, a phone on the desk. Dark blue night outside the window. The mood is quiet, tired and a little funny. No text, no logos, no watermarks anywhere in the image.
 ```
 
-### W1-A-02｜大實話人像：剪輯最無聊｜主測
-上傳：① Ethan 的真實照片 ② `W1-A-02_ref_simone_i016.jpg`
+### M1-A-02｜大實話人像：剪輯最無聊｜主測
+上傳：① Ethan 的真實照片 ② `M1-A-02_ref_simone_i016.jpg`
 
 ```
 Image 1 is a real photo of the presenter. Image 2 is a reference ad: use it only for the caption-bar layout, size and position. Do not use the person, brand, logo or green color from image 2.
@@ -93,8 +93,8 @@ Bar 2: #FF5A1F background, bold white text: "and we all know it."
 No other text, no logos, no watermarks.
 ```
 
-### W1-A-03｜大實話人像：Stop editing｜主測
-上傳：① Ethan 的真實照片（最好和 A-02 不同張） ② `W1-A-03_ref_simone_i020.jpg`
+### M1-A-03｜大實話人像：Stop editing｜主測
+上傳：① Ethan 的真實照片（最好和 A-02 不同張） ② `M1-A-03_ref_simone_i020.jpg`
 
 ```
 Image 1 is a real photo of the presenter. Image 2 is a reference ad: use it only for the caption-bar layout, size and position. Do not use the person, brand, logo or green color from image 2.
@@ -108,8 +108,8 @@ No other text, no logos, no watermarks.
 
 ## 五、B 組：省錢
 
-### W1-B-01｜帳單算式｜主測
-上傳：`W1-B-01_ref_yonko_i000.jpg`
+### M1-B-01｜帳單算式｜主測
+上傳：`M1-B-01_ref_yonko_i000.jpg`
 
 ```
 The attached image is a reference ad. Match its layout, spacing, typography and polish, but do not copy its text, logo, brand name or lime-green color. Use only the text below.
@@ -123,8 +123,8 @@ Tiny footer: "Studiv · Mia   |   7-day money-back guarantee".
 Clean, modern, fintech-style layout. Render all text exactly as written, no other text.
 ```
 
-### W1-B-02｜一次付清，沒有月費｜主測
-上傳：`W1-B-02_ref_simone_i004.jpg`
+### M1-B-02｜一次付清，沒有月費｜主測
+上傳：`M1-B-02_ref_simone_i004.jpg`
 
 ```
 The attached image is a reference ad. Match its layout, spacing, typography and polish, but do not copy its text, logo, brand name or green color. Use only the text below.
@@ -139,8 +139,8 @@ Footer in small white text: "Studiv · Mia   |   7-day money-back guarantee".
 Minimal, typographic, lots of negative space. Render all text exactly as written, no other text.
 ```
 
-### W1-B-03｜一年花多少在 AI 訂閱｜主測
-上傳：`W1-B-03_ref_yonko_i004.jpg`
+### M1-B-03｜一年花多少在 AI 訂閱｜主測
+上傳：`M1-B-03_ref_yonko_i004.jpg`
 
 ```
 The attached image is a reference ad. Match its receipt-card style, spacing, typography and polish, but do not copy its text, logo, brand name, currency or lime-green color. Use only the text below.
@@ -155,8 +155,8 @@ Render all text exactly as written, no real company names, no other text.
 
 ## 六、C 組：不用學
 
-### W1-C-01｜老闆版：不用會剪輯｜主測
-上傳：`W1-C-01_ref_simone_i010.jpg`
+### M1-C-01｜老闆版：不用會剪輯｜主測
+上傳：`M1-C-01_ref_simone_i010.jpg`
 
 ```
 The attached image is a reference ad. Match its layout, spacing, typography and polish, but do not copy its logo, brand name, footer or green color. Use only the text below.
@@ -169,8 +169,8 @@ Footer: "Studiv · Mia   |   Runs in your browser".
 Minimal UI style, flat design. Render all text exactly as written, no other text.
 ```
 
-### W1-C-02｜不用學剪輯（時間軸 vs 一句話）｜主測
-上傳：`W1-C-02_ref_simone_i012.jpg`
+### M1-C-02｜不用學剪輯（時間軸 vs 一句話）｜主測
+上傳：`M1-C-02_ref_simone_i012.jpg`
 
 ```
 The attached image is a reference ad. Match its dark style, spacing, typography and the look of its editing-timeline graphic, but do not copy its text, person, logo, brand name or green color. Use only the text below.
@@ -181,8 +181,8 @@ Footer: "Studiv · Mia   |   First cut in about a minute".
 Clean, flat UI style. Render all text exactly as written, no other text.
 ```
 
-### W1-C-03｜No timeline 字卡｜主測
-上傳：`W1-C-03_ref_simone_i030.jpg`
+### M1-C-03｜No timeline 字卡｜主測
+上傳：`M1-C-03_ref_simone_i030.jpg`
 
 ```
 The attached image is a reference ad. Match its layout (big headline on top, a row of three small cards below), spacing, typography and polish, but do not copy its text, logo, brand name or green color. Use only the text below.
@@ -201,24 +201,24 @@ Minimal and typographic. Render all text exactly as written, no other text.
 
 | 編碼 | 對標原圖 | 需要的素材 |
 |---|---|---|
-| W1-D-01 | `W1-D-01_ref_simone_i000.jpg`（2×3 成品格子） | 一支 Mia 剪好的影片，成品截圖 6 張（畫面要有字幕） |
-| W1-D-02 | `W1-D-02_ref_simone_i012.jpg`（人像＋時間軸＋步驟標註） | 同一支影片：原始素材截圖 1 張 + Mia 編輯畫面截圖 1 張 |
-| W1-D-03 | `W1-D-03_ref_simone_i030.jpg`（大標題＋3 格） | 同一支素材套 5 種不同風格，每種 1 張截圖 |
+| M1-D-01 | `M1-D-01_ref_simone_i000.jpg`（2×3 成品格子） | 一支 Mia 剪好的影片，成品截圖 6 張（畫面要有字幕） |
+| M1-D-02 | `M1-D-02_ref_simone_i012.jpg`（人像＋時間軸＋步驟標註） | 同一支影片：原始素材截圖 1 張 + Mia 編輯畫面截圖 1 張 |
+| M1-D-03 | `M1-D-03_ref_simone_i030.jpg`（大標題＋3 格） | 同一支素材套 5 種不同風格，每種 1 張截圖 |
 
 ---
 
 ## 八、備用（主測有張圖跑不動時換上）
 
-### W1-A-04｜深夜情緒圖（寫實版）｜備用
-上傳：`W1-A-04_ref_simone_i002.jpg`
+### M1-A-04｜深夜情緒圖（寫實版）｜備用
+上傳：`M1-A-04_ref_simone_i002.jpg`
 
 ```
 The attached image is a reference ad. Use it only for composition and mood. Create a new, original scene in a realistic photographic style, not 3D animation.
 Vertical 4:5 image, cinematic and realistic, like a candid photo. A content creator in his late 20s wearing a grey hoodie has fallen asleep with his head on the keyboard at a home desk late at night. The monitor glows with a video editing timeline full of clips and audio waveforms. Warm desk lamp, three empty coffee cups, crumpled sticky notes, a phone on the desk. Dark blue night outside the window. The mood is quiet, tired and a little funny. No text, no logos, no watermarks anywhere in the image.
 ```
 
-### W1-A-05｜大實話人像：還在自己剪就落後了｜備用
-上傳：① Ethan 的真實照片 ② `W1-A-05_ref_simone_i014.jpg`
+### M1-A-05｜大實話人像：還在自己剪就落後了｜備用
+上傳：① Ethan 的真實照片 ② `M1-A-05_ref_simone_i014.jpg`
 
 ```
 Image 1 is a real photo of the presenter. Image 2 is a reference ad: use it only for the caption-bar layout, size and position. Do not use the person, brand, logo or green color from image 2.
@@ -228,8 +228,8 @@ Bar 2: #FF5A1F background, bold white text: "you're missing the biggest shift."
 No other text, no logos, no watermarks.
 ```
 
-### W1-A-06｜大實話人像：拍幾分鐘、剪幾小時｜備用
-上傳：① Ethan 的真實照片 ② `W1-A-06_ref_simone_i028.jpg`
+### M1-A-06｜大實話人像：拍幾分鐘、剪幾小時｜備用
+上傳：① Ethan 的真實照片 ② `M1-A-06_ref_simone_i028.jpg`
 
 ```
 Image 1 is a real photo of the presenter. Image 2 is a reference ad: use it only for the caption-bar layout, size and position. Do not use the person, brand, logo or green color from image 2.
@@ -247,15 +247,15 @@ No other text, no logos, no watermarks.
 
 | 編碼 | 上線日 | 花費 | 曝光 | CTR | CPC | 落地頁瀏覽 | 加購 | 購買 | CPA | 結論（保留／關掉／換圖） |
 |---|---|---|---|---|---|---|---|---|---|---|
-| W1-A-01 | | | | | | | | | | |
-| W1-A-02 | | | | | | | | | | |
-| W1-A-03 | | | | | | | | | | |
-| W1-B-01 | | | | | | | | | | |
-| W1-B-02 | | | | | | | | | | |
-| W1-B-03 | | | | | | | | | | |
-| W1-C-01 | | | | | | | | | | |
-| W1-C-02 | | | | | | | | | | |
-| W1-C-03 | | | | | | | | | | |
-| W1-D-01 | | | | | | | | | | |
-| W1-D-02 | | | | | | | | | | |
-| W1-D-03 | | | | | | | | | | |
+| M1-A-01 | | | | | | | | | | |
+| M1-A-02 | | | | | | | | | | |
+| M1-A-03 | | | | | | | | | | |
+| M1-B-01 | | | | | | | | | | |
+| M1-B-02 | | | | | | | | | | |
+| M1-B-03 | | | | | | | | | | |
+| M1-C-01 | | | | | | | | | | |
+| M1-C-02 | | | | | | | | | | |
+| M1-C-03 | | | | | | | | | | |
+| M1-D-01 | | | | | | | | | | |
+| M1-D-02 | | | | | | | | | | |
+| M1-D-03 | | | | | | | | | | |
