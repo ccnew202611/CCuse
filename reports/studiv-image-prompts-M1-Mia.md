@@ -119,7 +119,7 @@ Grey text: "25 videos × $50 an editor"
 Below it, a huge black number "$1,250" with a thick red strikethrough line.
 Small grey text: "every single month"
 Small grey italic text: "...or"
-A rounded card with #FF5A1F background and a soft shadow, left-aligned, containing white text: small "Studiv Mia", huge "$59", and smaller "One payment. No subscription."
+A rounded card with #FF5A1F background and a soft shadow, left-aligned, containing white text: small "Studiv Mia", huge "$59", and smaller "One payment. 25+ videos a month, forever."
 Lower down, a wide black rounded bar with white text: "One month of editor bills pays for this " followed by "21 times over." in #FF5A1F.
 Under it, a small black pill with a #FF5A1F dot and white text: "7-day money-back guarantee".
 Clean, modern, fintech-style layout with lots of space. Render all text exactly as written, no other text.
