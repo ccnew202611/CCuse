@@ -1,6 +1,8 @@
-# Studiv 第一批圖片素材：編碼與完整提示詞（W1）
+# Studiv 第一批圖片素材：編碼、對標原圖與完整提示詞（W1）
 
 日期：2026-12-10　｜　強調色先用 `#FF5A1F`，有品牌主色就全部替換
+
+順序和簡報「第一批：4 個廣告組」完全一致；每張都附一張對標原圖，放在 `studiv-image-prompts-W1-refs/` 資料夾，檔名開頭就是編碼（例如 `W1-B-01_ref_yonko_i000.jpg`）。
 
 ---
 
@@ -12,129 +14,105 @@
 |---|---|---|
 | `W1` | 第幾批素材 | W1、W2、W3… |
 | `A` | 廣告組（賣點） | A 省時間／B 省錢／C 不用學／D 成品夠好 |
-| `01` | 組內第幾張 | 01、02、03… |
+| `01` | 組內第幾張 | 01–03 主測，04 以後備用 |
 | `F` / `S` | 尺寸 | F = 4:5 動態消息（Feed）／S = 9:16 限時動態、Reels（Story） |
 
 **重生的版本**：在後面加 `v2`、`v3`，例如 `W1-B-01-F-v2`。
 
-**三個地方都用同一個編碼：**
+**同一個編碼用在三個地方：**
 1. 圖片檔名：`W1-B-01-F.png`
 2. Meta 廣告名稱：`W1-B-01｜帳單算式｜省錢`（同一則廣告放 F、S 兩個尺寸，所以廣告名稱不帶 F/S）
-3. 下面的復盤表
+3. 最後的復盤表
 
 廣告組名稱：`W1-A｜省時間`、`W1-B｜省錢`、`W1-C｜不用學`、`W1-D｜成品夠好`
 
 ---
 
-## 二、總表
+## 二、總表（和簡報順序一致）
 
-「主測」= 第一批要上的 3 張；「備用」= 主測有張圖跑不動時，換上去的替補。
+| 編碼 | 簡報裡的名稱 | 狀態 | 對標原圖（排名＝該廣告主在投廣告的曝光排名） | 原圖檔 |
+|---|---|---|---|---|
+| W1-A-01 | I2 深夜情緒圖 | 主測 | Simone 第 8/294 名，廣告 1789781302074070 | `W1-A-01_ref_simone_i002.jpg` |
+| W1-A-02 | I8 大實話人像：剪輯最無聊 | 主測 | Simone 第 58/294 名，廣告 995834943071307 | `W1-A-02_ref_simone_i016.jpg` |
+| W1-A-03 | I8 大實話人像：Stop editing | 主測 | Simone 第 77/294 名，廣告 1999606797373288 | `W1-A-03_ref_simone_i020.jpg` |
+| W1-B-01 | I4 帳單算式 | 主測 | Yonko 第 3/67 名（跑 57 天），廣告 1575925143805117 | `W1-B-01_ref_yonko_i000.jpg` |
+| W1-B-02 | I3 一次付清 | 主測 | Simone 第 9/294 名，廣告 1605657198250680 | `W1-B-02_ref_simone_i004.jpg` |
+| W1-B-03 | 一年花多少在 AI 訂閱 | 主測 | Yonko 第 8/67 名（跑 57 天），廣告 1566765765134723 | `W1-B-03_ref_yonko_i004.jpg` |
+| W1-C-01 | I6 老闆版 | 主測 | Simone 第 38/294 名，廣告 1723919292462387 | `W1-C-01_ref_simone_i010.jpg` |
+| W1-C-02 | You don't have to learn editing | 主測 | Simone 第 44/294 名，廣告 2153597295279156 | `W1-C-02_ref_simone_i012.jpg` |
+| W1-C-03 | No timeline 字卡 | 主測 | Simone 第 148/294 名，廣告 1645214070736737 | `W1-C-03_ref_simone_i030.jpg` |
+| W1-D-01 | I1 Can you tell | 主測 | Simone 第 5/294 名，廣告 999244562704485 | `W1-D-01_ref_simone_i000.jpg` |
+| W1-D-02 | I7 我拍 AI 剪 | 主測 | Simone 第 44/294 名，廣告 2153597295279156 | `W1-D-02_ref_simone_i012.jpg` |
+| W1-D-03 | 5 種風格並排 | 主測 | Simone 第 148/294 名，廣告 1645214070736737 | `W1-D-03_ref_simone_i030.jpg` |
+| W1-A-04 | 深夜情緒圖（寫實版） | 備用 | 同 A-01 | `W1-A-04_ref_simone_i002.jpg` |
+| W1-A-05 | 大實話人像：還在自己剪就落後了 | 備用 | Simone 第 57/294 名，廣告 28842337848770674 | `W1-A-05_ref_simone_i014.jpg` |
+| W1-A-06 | 大實話人像：拍幾分鐘、剪幾小時 | 備用 | Simone 第 144/294 名，廣告 5863418943882335 | `W1-A-06_ref_simone_i028.jpg` |
 
-| 編碼 | 名稱 | 廣告組 | 狀態 | 製作方式 | 對標 | 搭配文案 |
-|---|---|---|---|---|---|---|
-| W1-A-01 | 深夜剪片情緒圖（寫實） | A 省時間 | 主測 | Nano Banana | Simone 圖片第 8 名 | A 組文案 |
-| W1-A-02 | 深夜剪片情緒圖（3D 動畫） | A 省時間 | 備用 | Nano Banana | Simone 圖片第 8 名 | A 組文案 |
-| W1-A-03 | 大實話人像①：剪輯最無聊 | A 省時間 | 主測 | 上傳 Ethan 照片 + Nano Banana | Simone 大實話人像系列 | A 組文案 |
-| W1-A-04 | 大實話人像②：拍幾分鐘、剪幾小時 | A 省時間 | 主測 | 上傳 Ethan 照片 + Nano Banana | Simone 大實話人像系列 | A 組文案 |
-| W1-A-05 | 大實話人像③：還在自己剪就落後了 | A 省時間 | 備用 | 上傳 Ethan 照片 + Nano Banana | Simone 大實話人像系列 | A 組文案 |
-| W1-A-06 | Stop editing 字卡 | A 省時間 | 備用 | Nano Banana | Simone 影片第 19、20 名 | A 組文案 |
-| W1-B-01 | 剪輯師帳單算式 | B 省錢 | 主測 | Nano Banana | Yonko 第 3 名（跑 57 天） | B 組文案 |
-| W1-B-02 | 一次付清，沒有月費 | B 省錢 | 主測 | Nano Banana | Simone 圖片第 9 名 | B 組文案 |
-| W1-B-03 | 一年花多少在 AI 訂閱 | B 省錢 | 主測 | Nano Banana | Simone 圖片第 9 名 | B 組文案（訂閱版） |
-| W1-C-01 | 給老闆：不用會剪輯 | C 不用學 | 主測 | Nano Banana | Simone 圖片第 38 名 | C 組文案 |
-| W1-C-02 | 不用學剪輯（時間軸 vs 一句話） | C 不用學 | 主測 | Nano Banana | Simone 圖片第 38 名 | C 組文案 |
-| W1-C-03 | 沒有時間軸字卡 | C 不用學 | 主測 | Nano Banana | Simone 圖片第 38 名 | C 組文案 |
-| W1-D-01 | 你看得出是 AI 剪的嗎 | D 成品夠好 | 主測 | 真實 Mia 截圖排版 | Simone 圖片第 5 名 | D 組文案 |
-| W1-D-02 | 我拍，AI 剪 | D 成品夠好 | 主測 | 真實 Mia 截圖排版 | Simone、Yonko | D 組文案 |
-| W1-D-03 | 同一支素材 5 種風格 | D 成品夠好 | 主測 | 真實 Mia 截圖排版 | Simone、Ryan | D 組文案 |
+C-02／C-03 在簡報裡沒有專屬對標，這裡配的是版式最接近的 Simone 圖：C-02 用它的「人像＋時間軸」排法，C-03 用它的「大字標題＋下方 3 格」排法。
 
 ---
 
 ## 三、使用方式
 
-1. 每段提示詞整段複製，貼到 Gemini（Nano Banana Pro）。
-2. 先生 4:5（編碼 `-F`）。滿意後在同一個對話接著輸入下面這句，生 9:16（編碼 `-S`）：
+1. 在 Gemini（Nano Banana Pro）**先上傳對標原圖**（人像那幾張要再加上 Ethan 的照片），再貼提示詞。
+2. 每段提示詞開頭都寫了「參考圖只學版式和質感，不抄文字、品牌、顏色和人」。這句不要刪：對標圖上有競品的品牌、綠色和真人，照抄會撞品牌，人像也可能被換成對方的臉。
+3. 先生 4:5（`-F`）。滿意後在同一個對話接著輸入下面這句，生 9:16（`-S`）：
 
 ```
 Same design and same text, now as a vertical 9:16 image. Keep all important text inside the middle area, away from the top 14% and bottom 20% of the image.
 ```
 
-3. 字拼錯就回覆：
+4. 字拼錯就回覆：
 
 ```
 Fix the text. It must read exactly: "（把正確的那句英文貼在這裡）". Change nothing else.
 ```
 
-4. 下載後用編碼改檔名，例如 `W1-A-01-F.png`、`W1-A-01-S.png`。
+5. 下載後用編碼改檔名，例如 `W1-A-01-F.png`、`W1-A-01-S.png`。
 
 ---
 
 ## 四、A 組：省時間
 
-### W1-A-01｜深夜剪片情緒圖（寫實）｜主測
+### W1-A-01｜深夜情緒圖（3D 動畫，跟對標同風格）｜主測
+上傳：`W1-A-01_ref_simone_i002.jpg`
 
 ```
-Vertical 4:5 image, cinematic and realistic, like a candid photo. A content creator in his late 20s wearing a grey hoodie has fallen asleep with his head on the keyboard at a home desk late at night. The monitor glows with a video editing timeline full of clips and audio waveforms. Warm desk lamp, three empty coffee cups, crumpled sticky notes, a phone on the desk. Dark blue night outside the window. The mood is quiet, tired and a little funny. No text, no logos, no watermarks anywhere in the image.
+The attached image is a reference ad. Use it only for style, lighting, composition and quality. Create a new, original scene: do not copy the character, room or details one to one.
+Vertical 4:5 image in a 3D animated film style, soft cinematic lighting, expressive character. A content creator in his late 20s wearing a grey hoodie has fallen asleep with his head on the keyboard at a home desk late at night. The monitor glows with a video editing timeline full of clips and audio waveforms. Warm desk lamp, three empty coffee cups, crumpled sticky notes, a phone on the desk. Dark blue night outside the window. The mood is quiet, tired and a little funny. No text, no logos, no watermarks anywhere in the image.
 ```
 
-### W1-A-02｜深夜剪片情緒圖（3D 動畫）｜備用
+### W1-A-02｜大實話人像：剪輯最無聊｜主測
+上傳：① Ethan 的真實照片 ② `W1-A-02_ref_simone_i016.jpg`
 
 ```
-Vertical 4:5 image in a 3D animated film style, soft cinematic lighting, expressive characters. A content creator in his late 20s wearing a grey hoodie has fallen asleep with his head on the keyboard at a home desk late at night. The monitor glows with a video editing timeline full of clips and audio waveforms. Warm desk lamp, three empty coffee cups, crumpled sticky notes, a phone on the desk. Dark blue night outside the window. The mood is quiet, tired and a little funny. No text, no logos, no watermarks anywhere in the image.
-```
-
-### W1-A-03｜大實話人像①：剪輯最無聊｜主測
-
-先上傳 Ethan 的真實照片，再貼提示詞（不要讓 AI 生成假的人像）。
-
-```
-Use the uploaded photo of this man exactly as it is. Do not change his face, hair, body, expression or clothes. Crop to vertical 4:5 so it looks like a paused frame from a talking-head video. Add two caption bars in the lower third, styled like short-video captions with rounded corners:
-Bar 1: white background, bold black text: "Editing is the most boring part of making content."
-Bar 2: #FF5A1F background, bold white text: "And we all know it."
+Image 1 is a real photo of the presenter. Image 2 is a reference ad: use it only for the caption-bar layout, size and position. Do not use the person, brand, logo or green color from image 2.
+Use the person from image 1 exactly as he is. Do not change his face, hair, body, expression or clothes. Crop to vertical 4:5 so it looks like a paused frame from a talking-head video. Add two caption bars just below his chin, centered, styled like short-video captions with rounded corners:
+Bar 1: white background, bold black text: "Editing is the most boring part of making content,"
+Bar 2: #FF5A1F background, bold white text: "and we all know it."
 No other text, no logos, no watermarks.
 ```
 
-### W1-A-04｜大實話人像②：拍幾分鐘、剪幾小時｜主測
-
-先上傳 Ethan 的真實照片（最好和 A-03 用不同的一張），再貼提示詞。
+### W1-A-03｜大實話人像：Stop editing｜主測
+上傳：① Ethan 的真實照片（最好和 A-02 不同張） ② `W1-A-03_ref_simone_i020.jpg`
 
 ```
-Use the uploaded photo of this man exactly as it is. Do not change his face, hair, body, expression or clothes. Crop to vertical 4:5 so it looks like a paused frame from a talking-head video. Add two caption bars in the lower third, styled like short-video captions with rounded corners:
-Bar 1: white background, bold black text: "Filming takes minutes. Editing takes hours."
-Bar 2: #FF5A1F background, bold white text: "Stop editing your videos."
+Image 1 is a real photo of the presenter. Image 2 is a reference ad: use it only for the caption-bar layout, size and position. Do not use the person, brand, logo or green color from image 2.
+Use the person from image 1 exactly as he is. Do not change his face, hair, body, expression or clothes. Crop to vertical 4:5 so it looks like a paused frame from a talking-head video. Add two caption bars just below his chin, centered, styled like short-video captions with rounded corners:
+Bar 1: white background, bold black text: "Stop editing your videos."
+Bar 2: #FF5A1F background, bold white text: "Filming takes minutes. Editing takes hours."
 No other text, no logos, no watermarks.
-```
-
-### W1-A-05｜大實話人像③：還在自己剪就落後了｜備用
-
-先上傳 Ethan 的真實照片，再貼提示詞。
-
-```
-Use the uploaded photo of this man exactly as it is. Do not change his face, hair, body, expression or clothes. Crop to vertical 4:5 so it looks like a paused frame from a talking-head video. Add two caption bars in the lower third, styled like short-video captions with rounded corners:
-Bar 1: white background, bold black text: "If you're still editing your own videos,"
-Bar 2: #FF5A1F background, bold white text: "you're missing the biggest shift."
-No other text, no logos, no watermarks.
-```
-
-### W1-A-06｜Stop editing 字卡｜備用
-
-```
-Vertical 4:5 graphic ad, near-black background (#111111) with a subtle film-grain texture. Large bold sans-serif headline, left-aligned, on three lines:
-"Stop editing" (white)
-"your videos." (white)
-"Let AI do it." (#FF5A1F)
-Below in smaller grey text: "First cut in about a minute. Captions on every word."
-At the bottom, a thin footer line in small white text: "Studiv · Mia   |   7-day money-back guarantee".
-Clean, minimal, lots of empty space. Render all text exactly as written, no other text.
 ```
 
 ---
 
 ## 五、B 組：省錢
 
-### W1-B-01｜剪輯師帳單算式｜主測
+### W1-B-01｜帳單算式｜主測
+上傳：`W1-B-01_ref_yonko_i000.jpg`
 
 ```
+The attached image is a reference ad. Match its layout, spacing, typography and polish, but do not copy its text, logo, brand name or lime-green color. Use only the text below.
 Vertical 4:5 graphic ad, warm off-white background (#F6F3EE) with a faint grid. Top-left small grey label: "What editing really costs".
 Large bold black math line: "10 videos × $150 ="
 Below it, a very large number "$1,500" with a thick red strikethrough line, and small grey text "every single month".
@@ -146,9 +124,11 @@ Clean, modern, fintech-style layout. Render all text exactly as written, no othe
 ```
 
 ### W1-B-02｜一次付清，沒有月費｜主測
+上傳：`W1-B-02_ref_simone_i004.jpg`
 
 ```
-Vertical 4:5 graphic ad, near-black background (#111111). Huge bold white sans-serif text stacked on the left, four lines:
+The attached image is a reference ad. Match its layout, spacing, typography and polish, but do not copy its text, logo, brand name or green color. Use only the text below.
+Vertical 4:5 graphic ad, near-black background (#111111) with a soft dark glow. Huge bold white sans-serif text stacked on the left, four lines:
 "One"
 "payment."
 "No monthly"
@@ -160,47 +140,55 @@ Minimal, typographic, lots of negative space. Render all text exactly as written
 ```
 
 ### W1-B-03｜一年花多少在 AI 訂閱｜主測
+上傳：`W1-B-03_ref_yonko_i004.jpg`
 
 ```
-Vertical 4:5 graphic ad, off-white background. Headline in bold black at the top: "How much did you spend on AI subscriptions this year?"
-In the middle, a messy stack of five overlapping receipt-style cards, each showing a generic line like "Monthly plan  $29.99", "Pro plan  $49.00", "Renewal  $19.99" (no brand names, no logos).
+The attached image is a reference ad. Match its receipt-card style, spacing, typography and polish, but do not copy its text, logo, brand name, currency or lime-green color. Use only the text below.
+Vertical 4:5 graphic ad, warm off-white background with a faint grid. Headline in bold black at the top: "How much did you spend on AI subscriptions this year?"
+In the middle, a messy stack of overlapping receipt-style cards, each showing one generic line: "Monthly plan  $29.99", "Pro plan  $49.00", "Renewal  $19.99" (no brand names, no logos).
 On top of the stack, one clean card with #FF5A1F background and white bold text: "$59. Once." and smaller "AI video editor. No monthly fee."
 Footer: "Studiv · Mia   |   7-day money-back guarantee".
-Render all text exactly as written, no real company names.
+Render all text exactly as written, no real company names, no other text.
 ```
 
 ---
 
 ## 六、C 組：不用學
 
-### W1-C-01｜給老闆：不用會剪輯｜主測
+### W1-C-01｜老闆版：不用會剪輯｜主測
+上傳：`W1-C-01_ref_simone_i010.jpg`
 
 ```
-Vertical 4:5 graphic ad, near-black background. Small rounded label at the top-left in #FF5A1F: "For business owners".
+The attached image is a reference ad. Match its layout, spacing, typography and polish, but do not copy its logo, brand name, footer or green color. Use only the text below.
+Vertical 4:5 graphic ad, near-black background with a soft dark glow. Small rounded label at the top-left in #FF5A1F: "For business owners".
 Big bold white headline: "Professional videos."
 Second line in #FF5A1F: "No editing skills needed."
-Below, a clean chat-style input box (white, rounded) with the typed text "Make it look like my brand." and a small round send button.
-Under the box, three font samples "Aa  Aa  Aa" in different typefaces and a row of five round color swatches.
+Below, a clean chat-style input box (dark grey, rounded) with the typed text "Make it look like my brand." and a small round #FF5A1F send button.
+Under the box, three font samples "Aa  Aa  Aa" in different typefaces and a small grid of round color swatches.
 Footer: "Studiv · Mia   |   Runs in your browser".
 Minimal UI style, flat design. Render all text exactly as written, no other text.
 ```
 
 ### W1-C-02｜不用學剪輯（時間軸 vs 一句話）｜主測
+上傳：`W1-C-02_ref_simone_i012.jpg`
 
 ```
-Vertical 4:5 graphic ad, off-white background. Bold black headline at the top: "You don't have to learn video editing."
+The attached image is a reference ad. Match its dark style, spacing, typography and the look of its editing-timeline graphic, but do not copy its text, person, logo, brand name or green color. Use only the text below.
+Vertical 4:5 graphic ad, near-black background. Bold white headline at the top: "You don't have to"; second line in #FF5A1F: "learn video editing."
 Left half: a complicated professional video editing timeline with many tracks, keyframes and tiny buttons, greyed out and crossed out with a big red X.
 Right half: one simple chat bubble that says "Cut the pauses. Add captions." and below it a small #FF5A1F badge that says "Done."
 Footer: "Studiv · Mia   |   First cut in about a minute".
-Clean flat illustration style. Render all text exactly as written, no other text.
+Clean, flat UI style. Render all text exactly as written, no other text.
 ```
 
-### W1-C-03｜沒有時間軸字卡｜主測
+### W1-C-03｜No timeline 字卡｜主測
+上傳：`W1-C-03_ref_simone_i030.jpg`
 
 ```
+The attached image is a reference ad. Match its layout (big headline on top, a row of three small cards below), spacing, typography and polish, but do not copy its text, logo, brand name or green color. Use only the text below.
 Vertical 4:5 graphic ad, near-black background. Huge bold white text on two lines: "No timeline." "No keyframes."
 Third line in #FF5A1F: "Just say what you want."
-Behind the text, a faint, blurred editing timeline graphic at 15% opacity.
+Below, a row of three small dark rounded cards, each with a simple icon and a short label: "Cut the pauses", "Add captions", "Make it punchy".
 Footer: "Studiv · Mia   |   $59 once".
 Minimal and typographic. Render all text exactly as written, no other text.
 ```
@@ -209,25 +197,59 @@ Minimal and typographic. Render all text exactly as written, no other text.
 
 ## 七、D 組：成品夠好（不用 AI 生成）
 
-這組賣的是真實成品，用 AI 生成的畫面當成品證明會傷信任，也可能違反廣告政策。提供真實截圖後由我排版，輸出 F、S 兩個尺寸。
+這組賣的是真實成品，用 AI 生成的畫面當成品證明會傷信任，也可能違反廣告政策。給我真實截圖，我照對標原圖的版式排版，輸出 F、S 兩個尺寸。
 
-| 編碼 | 需要的素材 |
-|---|---|
-| W1-D-01 | 一支 Mia 剪好的影片，成品截圖 3–4 張（畫面要有字幕） |
-| W1-D-02 | 同一支影片：原始素材截圖 2–3 張 + 成品截圖 2–3 張 |
-| W1-D-03 | 同一支素材套 5 種不同風格，每種 1 張截圖 |
+| 編碼 | 對標原圖 | 需要的素材 |
+|---|---|---|
+| W1-D-01 | `W1-D-01_ref_simone_i000.jpg`（2×3 成品格子） | 一支 Mia 剪好的影片，成品截圖 6 張（畫面要有字幕） |
+| W1-D-02 | `W1-D-02_ref_simone_i012.jpg`（人像＋時間軸＋步驟標註） | 同一支影片：原始素材截圖 1 張 + Mia 編輯畫面截圖 1 張 |
+| W1-D-03 | `W1-D-03_ref_simone_i030.jpg`（大標題＋3 格） | 同一支素材套 5 種不同風格，每種 1 張截圖 |
 
 ---
 
-## 八、復盤表（上線後填）
+## 八、備用（主測有張圖跑不動時換上）
+
+### W1-A-04｜深夜情緒圖（寫實版）｜備用
+上傳：`W1-A-04_ref_simone_i002.jpg`
+
+```
+The attached image is a reference ad. Use it only for composition and mood. Create a new, original scene in a realistic photographic style, not 3D animation.
+Vertical 4:5 image, cinematic and realistic, like a candid photo. A content creator in his late 20s wearing a grey hoodie has fallen asleep with his head on the keyboard at a home desk late at night. The monitor glows with a video editing timeline full of clips and audio waveforms. Warm desk lamp, three empty coffee cups, crumpled sticky notes, a phone on the desk. Dark blue night outside the window. The mood is quiet, tired and a little funny. No text, no logos, no watermarks anywhere in the image.
+```
+
+### W1-A-05｜大實話人像：還在自己剪就落後了｜備用
+上傳：① Ethan 的真實照片 ② `W1-A-05_ref_simone_i014.jpg`
+
+```
+Image 1 is a real photo of the presenter. Image 2 is a reference ad: use it only for the caption-bar layout, size and position. Do not use the person, brand, logo or green color from image 2.
+Use the person from image 1 exactly as he is. Do not change his face, hair, body, expression or clothes. Crop to vertical 4:5 so it looks like a paused frame from a talking-head video. Add two caption bars just below his chin, centered, styled like short-video captions with rounded corners:
+Bar 1: white background, bold black text: "If you're still editing your own videos,"
+Bar 2: #FF5A1F background, bold white text: "you're missing the biggest shift."
+No other text, no logos, no watermarks.
+```
+
+### W1-A-06｜大實話人像：拍幾分鐘、剪幾小時｜備用
+上傳：① Ethan 的真實照片 ② `W1-A-06_ref_simone_i028.jpg`
+
+```
+Image 1 is a real photo of the presenter. Image 2 is a reference ad: use it only for the caption-bar layout, size and position. Do not use the person, brand, logo or green color from image 2.
+Use the person from image 1 exactly as he is. Do not change his face, hair, body, expression or clothes. Crop to vertical 4:5 so it looks like a paused frame from a talking-head video. Add two caption bars just below his chin, centered, styled like short-video captions with rounded corners:
+Bar 1: white background, bold black text: "If you're tired of editing your own videos,"
+Bar 2: #FF5A1F background, bold white text: "let AI do it."
+No other text, no logos, no watermarks.
+```
+
+---
+
+## 九、復盤表（上線後填）
 
 每張圖至少跑到 1,000–3,000 次曝光再下判斷。
 
 | 編碼 | 上線日 | 花費 | 曝光 | CTR | CPC | 落地頁瀏覽 | 加購 | 購買 | CPA | 結論（保留／關掉／換圖） |
 |---|---|---|---|---|---|---|---|---|---|---|
 | W1-A-01 | | | | | | | | | | |
+| W1-A-02 | | | | | | | | | | |
 | W1-A-03 | | | | | | | | | | |
-| W1-A-04 | | | | | | | | | | |
 | W1-B-01 | | | | | | | | | | |
 | W1-B-02 | | | | | | | | | | |
 | W1-B-03 | | | | | | | | | | |
