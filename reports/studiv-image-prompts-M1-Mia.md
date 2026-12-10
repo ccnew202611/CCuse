@@ -171,7 +171,7 @@ The reference image on this page is a competitor ad. Match its layout, spacing, 
 Vertical 4:5 graphic ad, near-black background with a subtle grain and a soft dark-orange glow.
 Small rounded outlined label at the top-left, #FF5A1F text: "Made for busy business owners".
 Huge bold white headline on two lines: "On-brand videos." "Every week."
-Next line, large bold #FF5A1F text: "Zero editing skills."
+Next line, large bold #FF5A1F text: "No editing experience needed."
 Below, a wide dark rounded input box with a thin #FF5A1F border, a "+" on the left, the typed text "Use my logo colors and a clean font." with a blinking cursor, and a round #FF5A1F send button with a white arrow.
 Under it, a dark rounded panel with three large font samples "Aa", "Aa", "Aa" in three different typefaces, and a 2×2 grid of round color swatches (white, grey, dark grey, #FF5A1F).
 Below, light-grey text on two lines: "Learning Premiere Pro or CapCut isn't your job." and "Running your business is."
@@ -193,7 +193,7 @@ Right side: a vertical list of four items. A thin #FF5A1F bracket line runs down
 "Word-by-word captions" / "synced to your voice"
 "Your look" / "fonts and colors applied"
 "5 versions" / "16:9, 9:16, 1:1 + covers"
-Below the panel, text on two lines: "You talk. AI handles every layer." (light grey) and "No timeline skills needed." (white, bold).
+Below the panel, text on two lines: "You talk. AI handles every layer." (light grey) and "No editing experience needed." (white, bold).
 Footer row: on the left, a small rounded #FF5A1F square icon with a white sparkle, next to two lines of text: "Mia" (white, bold) and "by Studiv" (grey, small). On the right, a dark rounded pill with a small shield icon and grey text: "7-day money-back guarantee".
 Render all text exactly as written, no other text.
 ```
