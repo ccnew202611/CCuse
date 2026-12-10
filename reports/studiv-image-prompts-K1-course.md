@@ -27,7 +27,7 @@
 上傳：`K1-A-01_ref_simone_i030.jpg`
 
 ```
-The reference image on this page is a competitor ad. Match its layout, spacing, typography and polish as closely as possible, but do not copy its text, logo, brand name, footer, currency or green color. Use only the text below.
+The reference image on this page is a competitor ad. Match its layout, spacing, typography and polish as closely as possible, but do not copy its text, logo, brand name, footer, currency or green color. Any face or text in the reference that is pixelated is hidden on purpose: never recreate, guess or restore it, and never use the person in it. Use only the text below.
 Vertical 4:5 graphic ad, near-black background with a subtle grain and a soft dark-orange glow.
 Layout, top to bottom, exactly like the reference: crossed-out quote, rebuttal, three cards, one line of text, footer.
 At the top, huge bold white text in quotation marks on two lines, each line crossed out with a thick red strikethrough: "“AI edits always" and "look like AI.”"
@@ -45,7 +45,7 @@ Render all text exactly as written, no other text.
 上傳：`K1-A-02_ref_yonko_i000.jpg`
 
 ```
-The reference image on this page is a competitor ad. Match its layout, spacing, typography and polish as closely as possible, but do not copy its text, logo, brand name, footer, currency or lime-green color. Use only the text below.
+The reference image on this page is a competitor ad. Match its layout, spacing, typography and polish as closely as possible, but do not copy its text, logo, brand name, footer, currency or lime-green color. Any face or text in the reference that is pixelated is hidden on purpose: never recreate, guess or restore it, and never use the person in it. Use only the text below.
 Vertical 4:5 graphic ad, warm off-white background (#F6F3EE) with a faint grid and a soft orange glow in the lower right.
 Top-left: a small #FF5A1F square icon and the text "AI Video Editing".
 Grey text: "25 videos × 4 hours an edit"
@@ -63,7 +63,7 @@ Clean, modern layout with lots of space. Render all text exactly as written, no 
 
 ```
 The person is Ethan: use the master photo of Ethan I uploaded in this chat. The reference image on this page is a competitor ad. Recreate its scene around Ethan: a similar background, room, lighting, camera angle and framing (a dim home studio, warm window light, a podcast microphone in front of him, talking to camera), and copy its caption-bar layout, size and position.
-Keep Ethan's identity exactly: same face, facial features, skin tone, hair and body type. It must clearly be the same real person. You may change his pose, expression and clothes to fit the scene (plain dark t-shirt, mid-sentence expression, a natural hand gesture). Never use the face or body of the person in the reference image, and do not copy its brand, logo or green color.
+Keep Ethan's identity exactly: same face, facial features, skin tone, hair and body type. It must clearly be the same real person. You may change his pose, expression and clothes to fit the scene (plain dark t-shirt, mid-sentence expression, a natural hand gesture). The face and text in the reference image are pixelated on purpose. Never recreate, guess or restore the person in the reference image: do not use their face, hair, body, tattoos or jewelry, and the result must not look like them. Do not use or guess any text from the reference image; use only the text written in this prompt, and do not copy its brand, logo or green color.
 Make it vertical 4:5 and photorealistic, like a paused frame from a talking-head video, not a polished studio portrait. Add two caption bars just below his chin, centered, styled like short-video captions with rounded corners:
 Bar 1: white background, bold black text: "The difference between a cheap edit and a great one"
 Bar 2: #FF5A1F background, bold white text: "isn't the software. It's the cuts."
@@ -91,7 +91,7 @@ Render all text exactly as written, no other text.
 
 ```
 The person is Ethan: use the master photo of Ethan I uploaded in this chat. The reference image on this page is a competitor ad. Recreate its scene around Ethan: a similar background, room, lighting, camera angle and framing (a dim home studio, warm window light, a podcast microphone in front of him, talking to camera), and copy its caption-bar layout, size and position.
-Keep Ethan's identity exactly: same face, facial features, skin tone, hair and body type. It must clearly be the same real person. You may change his pose, expression and clothes to fit the scene (plain dark t-shirt, mid-sentence expression, a natural hand gesture). Never use the face or body of the person in the reference image, and do not copy its brand, logo or green color.
+Keep Ethan's identity exactly: same face, facial features, skin tone, hair and body type. It must clearly be the same real person. You may change his pose, expression and clothes to fit the scene (plain dark t-shirt, mid-sentence expression, a natural hand gesture). The face and text in the reference image are pixelated on purpose. Never recreate, guess or restore the person in the reference image: do not use their face, hair, body, tattoos or jewelry, and the result must not look like them. Do not use or guess any text from the reference image; use only the text written in this prompt, and do not copy its brand, logo or green color.
 Make it vertical 4:5 and photorealistic, like a paused frame from a talking-head video, not a polished studio portrait. Add two caption bars just below his chin, centered, styled like short-video captions with rounded corners:
 Bar 1: white background, bold black text: "I'm not a video editor."
 Bar 2: #FF5A1F background, bold white text: "That's the point."
@@ -103,7 +103,7 @@ No other text, no logos, no watermarks.
 
 ```
 The person is Ethan: use the master photo of Ethan I uploaded in this chat. The reference image on this page is a competitor ad. Recreate its scene around Ethan: a similar background, room, lighting, camera angle and framing (a dim home studio, warm window light, a podcast microphone in front of him, talking to camera), and copy its caption-bar layout, size and position.
-Keep Ethan's identity exactly: same face, facial features, skin tone, hair and body type. It must clearly be the same real person. You may change his pose, expression and clothes to fit the scene (plain dark t-shirt, mid-sentence expression, a natural hand gesture). Never use the face or body of the person in the reference image, and do not copy its brand, logo or green color.
+Keep Ethan's identity exactly: same face, facial features, skin tone, hair and body type. It must clearly be the same real person. You may change his pose, expression and clothes to fit the scene (plain dark t-shirt, mid-sentence expression, a natural hand gesture). The face and text in the reference image are pixelated on purpose. Never recreate, guess or restore the person in the reference image: do not use their face, hair, body, tattoos or jewelry, and the result must not look like them. Do not use or guess any text from the reference image; use only the text written in this prompt, and do not copy its brand, logo or green color.
 Make it vertical 4:5 and photorealistic, like a paused frame from a talking-head video, not a polished studio portrait. Add two caption bars just below his chin, centered, styled like short-video captions with rounded corners:
 Bar 1: white background, bold black text: "I've shipped 120+ videos"
 Bar 2: #FF5A1F background, bold white text: "without hiring an editor."
@@ -114,7 +114,7 @@ No other text, no logos, no watermarks.
 上傳：`K1-C-01_ref_simone_i004.jpg`
 
 ```
-The reference image on this page is a competitor ad. Match its layout, spacing, typography and polish as closely as possible, but do not copy its text, logo, brand name, footer, currency or green color. Use only the text below.
+The reference image on this page is a competitor ad. Match its layout, spacing, typography and polish as closely as possible, but do not copy its text, logo, brand name, footer, currency or green color. Any face or text in the reference that is pixelated is hidden on purpose: never recreate, guess or restore it, and never use the person in it. Use only the text below.
 Vertical 4:5 graphic ad, near-black background with a subtle grain and a soft dark-orange glow.
 Huge bold sans-serif headline, left-aligned, stacked on four lines:
 "Editors who" (white)
@@ -130,7 +130,7 @@ Minimal, typographic, lots of negative space. Render all text exactly as written
 上傳：`K1-C-02_ref_yonko_i004.jpg`
 
 ```
-The reference image on this page is a competitor ad. Match its layout, spacing, typography and polish as closely as possible, but do not copy its text, logo, brand name, footer, currency or lime-green color. Use only the text below.
+The reference image on this page is a competitor ad. Match its layout, spacing, typography and polish as closely as possible, but do not copy its text, logo, brand name, footer, currency or lime-green color. Any face or text in the reference that is pixelated is hidden on purpose: never recreate, guess or restore it, and never use the person in it. Use only the text below.
 Vertical 4:5 graphic ad, warm off-white background (#F6F3EE) with a faint grid.
 Top-left: a small #FF5A1F square icon.
 Big bold black headline on two lines: "Two ways to edit." and "Pick one." — "Pick one." has a #FF5A1F highlighter stroke behind it.
@@ -160,7 +160,7 @@ Render all text exactly as written, no real brand names, no other text.
 上傳：`K1-R-01_ref_simone_i006.jpg`
 
 ```
-The reference image on this page is a competitor ad. Match its layout, spacing, typography and polish as closely as possible, but do not copy its text, logo, brand name, footer, currency or green color. Use only the text below.
+The reference image on this page is a competitor ad. Match its layout, spacing, typography and polish as closely as possible, but do not copy its text, logo, brand name, footer, currency or green color. Any face or text in the reference that is pixelated is hidden on purpose: never recreate, guess or restore it, and never use the person in it. Use only the text below.
 Vertical 4:5 graphic ad, near-black background with a subtle grain and a soft dark-orange glow.
 A slightly tilted rounded label at the top-left, #FF5A1F background, white text: "Limited-time price".
 Big bold headline on two lines: "The AI Video Editing course" (white) and "is $79 right now." (#FF5A1F).
