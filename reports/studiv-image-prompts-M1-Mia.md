@@ -88,8 +88,8 @@ Vertical 4:5 image in a 3D animated film style, soft cinematic lighting, express
 ```
 The person is a fictional American content creator (call him ALEX): a man in his early 30s, light-brown short hair, light stubble, friendly and expressive face, plain dark t-shirt. He must look like an ordinary real person, not a model, and must not resemble any real or famous person. The reference image on this page is a competitor ad. Recreate its scene around ALEX: a similar background, room, lighting, camera angle and framing (a dim home studio, warm window light, a podcast microphone in front of him, talking to camera), and copy its caption-bar layout, size and position. Never use the face or body of the person in the reference image, and do not copy its brand, logo or green color.
 Make it vertical 4:5 and photorealistic, like a paused frame from a talking-head video, not a polished studio portrait. Add two caption bars just below his chin, centered, styled like short-video captions with rounded corners:
-Bar 1: white background, bold black text: "Editing is the most boring part of making content,"
-Bar 2: #FF5A1F background, bold white text: "and we all know it."
+Bar 1: white background, bold black text: "Nobody started making videos"
+Bar 2: #FF5A1F background, bold white text: "to spend their nights editing."
 No other text, no logos, no watermarks.
 ```
 
@@ -115,12 +115,12 @@ No other text, no logos, no watermarks.
 The reference image on this page is a competitor ad. Match its layout, spacing, typography and polish as closely as possible, but do not copy its logo, brand name, currency or lime-green color. Use only the text below.
 Vertical 4:5 graphic ad, warm off-white background (#F6F3EE) with a faint grid and a soft orange glow in the lower right.
 Top-left: a small #FF5A1F square icon and the text "Studiv Mia".
-Grey text: "25 videos × $50 an editor"
-Below it, a huge black number "$1,250" with a thick red strikethrough line.
+Grey text: "25 videos × $100 an editor"
+Below it, a huge black number "$2,500" with a thick red strikethrough line.
 Small grey text: "every single month"
 Small grey italic text: "...or"
 A rounded card with #FF5A1F background and a soft shadow, left-aligned, containing white text: small "Studiv Mia", huge "$59", and smaller "One payment. 25+ videos a month, forever."
-Lower down, a wide black rounded bar with white text: "One month of editor bills pays for this " followed by "21 times over." in #FF5A1F.
+Lower down, a wide black rounded bar with white text: "One month of editor bills pays for this " followed by "42 times over." in #FF5A1F.
 Under it, a small black pill with a #FF5A1F dot and white text: "No AI plan needed. Also works in ChatGPT, Claude, Gemini & Grok."
 Clean, modern, fintech-style layout with lots of space. Render all text exactly as written, no other text.
 ```
@@ -245,8 +245,8 @@ Vertical 4:5 image, cinematic and realistic, like a candid photo. A content crea
 ```
 The person is a fictional American content creator (call him ALEX): a man in his early 30s, light-brown short hair, light stubble, friendly and expressive face, plain dark t-shirt. He must look like an ordinary real person, not a model, and must not resemble any real or famous person. The reference image on this page is a competitor ad. Recreate its scene around ALEX: a similar background, room, lighting, camera angle and framing (a dim home studio, warm window light, a podcast microphone in front of him, talking to camera), and copy its caption-bar layout, size and position. Never use the face or body of the person in the reference image, and do not copy its brand, logo or green color.
 Make it vertical 4:5 and photorealistic, like a paused frame from a talking-head video, not a polished studio portrait. Add two caption bars just below his chin, centered, styled like short-video captions with rounded corners:
-Bar 1: white background, bold black text: "If you're still editing your own videos,"
-Bar 2: #FF5A1F background, bold white text: "you're missing the biggest shift."
+Bar 1: white background, bold black text: "If you still edit every video yourself,"
+Bar 2: #FF5A1F background, bold white text: "you're doing it the hard way."
 No other text, no logos, no watermarks.
 ```
 

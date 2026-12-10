@@ -10,44 +10,52 @@
 
 | 編碼 | 檔名 | Ethan | 對標原圖 | 原廣告 ID |
 |---|---|---|---|---|
-| K1-A-01 | 261210-AI剪輯課程-K1-A-01-AI會剪但剪不好字卡-學專業剪法-會用AI但剪不好-無價 |  | Simone 第 148/294 名（刪除線標題＋下方 3 格） | 1645214070736737 |
-| K1-A-02 | 261210-AI剪輯課程-K1-A-02-4小時變60分鐘-學專業剪法-會用AI但剪不好-無價 |  | Yonko 第 3/67 名（跑 57 天，大數字劃掉＋強調色卡片） | 1575925143805117 |
+| K1-A-01 | 261210-AI剪輯課程-K1-A-01-AI剪得像AI被反駁-學專業剪法-會用AI但剪不好-無價 |  | Simone 第 148/294 名（刪除線引號＋反駁＋下方 3 格） | 1645214070736737 |
+| K1-A-02 | 261210-AI剪輯課程-K1-A-02-每月100小時變25小時-學專業剪法-會用AI但剪不好-有價 |  | Yonko 第 3/67 名（跑 57 天，算式＋劃掉大數字＋強調色卡片） | 1575925143805117 |
 | K1-A-03 | 261210-AI剪輯課程-K1-A-03-大實話人像-差在剪法不在軟體-學專業剪法-會用AI但剪不好-無價 | 要 | Simone 第 58/294 名（人像＋兩段字幕條） | 995834943071307 |
 | K1-B-01 | 261210-AI剪輯課程-K1-B-01-誰在教-數字背書-創辦人背書-自己剪片創作者-無價 | 要 | Simone 第 67/294 名（3 個大數字＋底部頭像） | 1500610381961094 |
 | K1-B-02 | 261210-AI剪輯課程-K1-B-02-大實話人像-我不是剪輯師-創辦人背書-自己剪片創作者-無價 | 要 | Simone 第 57/294 名（人像＋兩段字幕條） | 28842337848770674 |
 | K1-B-03 | 261210-AI剪輯課程-K1-B-03-大實話人像-120支片沒請剪輯師-創辦人背書-自己剪片創作者-無價 | 要 | Simone 第 144/294 名（人像＋兩段字幕條） | 5863418943882335 |
 | K1-C-01 | 261210-AI剪輯課程-K1-C-01-會用AI的剪輯師字卡-接更多案-接案剪輯師-無價 |  | Simone 第 9/294 名（超大字疊排） | 1605657198250680 |
-| K1-C-02 | 261210-AI剪輯課程-K1-C-02-剪一支4小時對比60分鐘-接更多案-接案剪輯師-無價 |  | Yonko 第 8/67 名（跑 57 天，兩張單據對比） | 1566765765134723 |
-| K1-C-03 | 261210-AI剪輯課程-K1-C-03-品牌私訊接案情境-接更多案-想開始接案的新手-無價 |  | Sarah 第 9/60 名（跑 49 天，大字＋對話框疊在畫面上） | 2404674523709907 |
+| K1-C-02 | 261210-AI剪輯課程-K1-C-02-兩種剪法二選一-接更多案-接案剪輯師-有價 |  | Yonko 第 8/67 名（跑 57 天，兩張單據二選一） | 1566765765134723 |
+| K1-C-03 | 261210-AI剪輯課程-K1-C-03-品牌私訊接案情境-接更多案-想開始接案的新手-無價 |  | Sarah 第 9/60 名（跑 49 天，手寫小字＋超大字＋對話框） | 2404674523709907 |
 | K1-R-01 | 261210-AI剪輯課程-K1-R-01-限時特價卡-限時方案-看過沒買的人-有價 |  | Simone 第 18/294 名（黑五特價卡） | 1181253111078868 |
 
 ## 提示詞
 
-### K1-A-01｜AI會剪但剪不好字卡
+### K1-A-01｜AI剪得像AI被反駁
 上傳：`K1-A-01_ref_simone_i030.jpg`
 
 ```
-The reference image on this page is a competitor ad. Match its layout, spacing, typography and polish, but do not copy its text, logo, brand name or green color. Use only the text below.
-Vertical 4:5 graphic ad, near-black background with a soft dark glow. Big bold white headline on two lines: "Your AI can already edit."
-Second line in #FF5A1F: "It just can't edit well."
-Below, a row of three small dark rounded cards, each with a simple icon and a short label: "The cuts", "The pacing", "The captions".
-Under the cards, small grey text: "Learn the 8-stage AI editing pipeline behind 120+ videos."
-Footer in small white text: "Studiv · AI Video Editing course   |   7-day money-back guarantee".
-Minimal and typographic. Render all text exactly as written, no other text.
+The reference image on this page is a competitor ad. Match its layout, spacing, typography and polish as closely as possible, but do not copy its text, logo, brand name, footer, currency or green color. Use only the text below.
+Vertical 4:5 graphic ad, near-black background with a subtle grain and a soft dark-orange glow.
+Layout, top to bottom, exactly like the reference: crossed-out quote, rebuttal, three cards, one line of text, footer.
+At the top, huge bold white text in quotation marks on two lines, each line crossed out with a thick red strikethrough: "“AI edits always" and "look like AI.”"
+Below, big bold text on two lines: "Not when you know" (white) and "how to cut." (#FF5A1F).
+A row of three dark rounded cards. Each card has a simple icon at the top, a bold white title and a small grey line:
+Card 1: scissors icon, "The cuts", "What to keep, what to drop."
+Card 2: speed icon, "The pacing", "How fast it should move."
+Card 3: caption icon, "The captions", "Where every word lands."
+Below the cards, light-grey text: "The 8-stage AI editing pipeline behind 120+ videos."
+Footer row: on the left, a small rounded #FF5A1F square icon with a white play symbol, next to two lines of text: "AI Video Editing" (white, bold) and "by Studiv" (grey, small). On the right, a dark rounded pill with a small shield icon and grey text: "7-day money-back guarantee".
+Render all text exactly as written, no other text.
 ```
 
-### K1-A-02｜4小時變60分鐘
+### K1-A-02｜每月100小時變25小時
 上傳：`K1-A-02_ref_yonko_i000.jpg`
 
 ```
-The reference image on this page is a competitor ad. Match its layout, spacing, typography and polish, but do not copy its text, logo, brand name or green color. Use only the text below.
-Vertical 4:5 graphic ad, warm off-white background (#F6F3EE) with a faint grid. Top-left small grey label: "Editing time per video".
-A very large number "4 hours" in black with a thick red strikethrough line.
-Small grey word "now" below it.
-Then a bold card with #FF5A1F background and rounded corners containing white text: large "60 minutes" and smaller "with the AI editing pipeline".
-At the bottom, a black pill-shaped bar with white text: "5 modules. 17 lessons. Learn it once."
-Tiny footer: "Studiv · AI Video Editing course   |   7-day money-back guarantee".
-Clean, modern layout. Render all text exactly as written, no other text.
+The reference image on this page is a competitor ad. Match its layout, spacing, typography and polish as closely as possible, but do not copy its text, logo, brand name, footer, currency or lime-green color. Use only the text below.
+Vertical 4:5 graphic ad, warm off-white background (#F6F3EE) with a faint grid and a soft orange glow in the lower right.
+Top-left: a small #FF5A1F square icon and the text "AI Video Editing".
+Grey text: "25 videos × 4 hours an edit"
+Below it, a huge black number "100 hours" with a thick red strikethrough line.
+Small grey text: "every single month"
+Small grey italic text: "...or"
+A rounded card with #FF5A1F background and a soft shadow, left-aligned, containing white text: small "With the AI editing pipeline", huge "25 hours", and smaller "Same 25 videos. 60 minutes each."
+Lower down, a wide black rounded bar with white text: "Learn it once. Get " followed by "75 hours back every month." in #FF5A1F.
+Under it, a small black pill with a #FF5A1F dot and white text: "Course $79 · 7-day money-back guarantee".
+Clean, modern layout with lots of space. Render all text exactly as written, no other text.
 ```
 
 ### K1-A-03｜大實話人像-差在剪法不在軟體
@@ -66,14 +74,15 @@ No other text, no logos, no watermarks.
 上傳：Ethan 母圖 + `K1-B-01_ref_simone_i018.jpg`
 
 ```
-The person is Ethan: use the master photo of Ethan I uploaded in this chat for the small round avatar. The reference image on this page is a competitor ad: match its layout, spacing, typography and polish, but do not copy its text, numbers, person, logo, brand name or green color. Use only the text below.
-Vertical 4:5 graphic ad, near-black background with a soft dark glow. Small white text at the top-left: "Who's teaching this?"
-Three huge bold numbers stacked on the left, each with a small grey caption under it:
+The person is Ethan: use the master photo of Ethan I uploaded in this chat for the small round avatar. The reference image on this page is a competitor ad: match its layout, spacing, typography and polish as closely as possible, but do not copy its text, numbers, person, logo, brand name or green color. Use only the text below.
+Vertical 4:5 graphic ad, near-black background with a subtle grain and a soft dark-orange glow.
+Small white text at the top-left: "Who's teaching this?"
+Three huge bold numbers stacked on the left, each with a small grey caption right under it:
 "200K+" (white), caption "YouTube subscribers"
-"120+" (white), caption "videos edited with AI"
+"120+" (white), caption "videos edited with this pipeline"
 "60 min" (#FF5A1F), caption "per video, down from 4 hours"
-At the bottom, a small round avatar of Ethan cropped from his photo (keep his face exactly) and the text "Ethan · Course creator".
-Footer in small white text: "Studiv · AI Video Editing course   |   7-day money-back guarantee".
+Below, a small round avatar of Ethan cropped from his photo (keep his face exactly) next to the text "Ethan · Creator of the course".
+Footer row: on the left, a small rounded #FF5A1F square icon with a white play symbol, next to two lines of text: "AI Video Editing" (white, bold) and "by Studiv" (grey, small). On the right, a dark rounded pill with a small shield icon and grey text: "7-day money-back guarantee".
 Render all text exactly as written, no other text.
 ```
 
@@ -105,29 +114,31 @@ No other text, no logos, no watermarks.
 上傳：`K1-C-01_ref_simone_i004.jpg`
 
 ```
-The reference image on this page is a competitor ad. Match its layout, spacing, typography and polish, but do not copy its text, logo, brand name or green color. Use only the text below.
-Vertical 4:5 graphic ad, near-black background with a soft dark glow. Huge bold white sans-serif text stacked on the left:
-"Editors who"
-"use AI"
-"will replace"
-"the ones who don't."
-The words "use AI" are in #FF5A1F.
-Below, smaller grey text: "Learn the AI editing pipeline. 4 hours of editing down to 60 minutes."
-Footer in small white text: "Studiv · AI Video Editing course   |   7-day money-back guarantee".
+The reference image on this page is a competitor ad. Match its layout, spacing, typography and polish as closely as possible, but do not copy its text, logo, brand name, footer, currency or green color. Use only the text below.
+Vertical 4:5 graphic ad, near-black background with a subtle grain and a soft dark-orange glow.
+Huge bold sans-serif headline, left-aligned, stacked on four lines:
+"Editors who" (white)
+"use AI" (#FF5A1F)
+"will replace" (white)
+"the ones who don't." (white)
+Below, smaller light-grey text on two lines: "Learn the AI editing pipeline once." and "Cut every edit from 4 hours to 60 minutes."
+Footer row: on the left, a small rounded #FF5A1F square icon with a white play symbol, next to two lines of text: "AI Video Editing" (white, bold) and "by Studiv" (grey, small). On the right, a dark rounded pill with a small shield icon and grey text: "7-day money-back guarantee".
 Minimal, typographic, lots of negative space. Render all text exactly as written, no other text.
 ```
 
-### K1-C-02｜剪一支4小時對比60分鐘
+### K1-C-02｜兩種剪法二選一
 上傳：`K1-C-02_ref_yonko_i004.jpg`
 
 ```
-The reference image on this page is a competitor ad. Match its layout, spacing, typography and polish, but do not copy its text, logo, brand name or green color. Use only the text below.
-Vertical 4:5 graphic ad, warm off-white background with a faint grid. Bold black headline at the top: "Two ways to edit a client video."
-Two receipt-style cards stacked:
-Card 1 (white, with a small grey "BEFORE" tag): lines "Rough cut", "Captions", "Revisions", total "4 hours".
-Card 2 (#FF5A1F background, white text, with a small "AFTER" tag): the same three lines, total "60 minutes".
-At the bottom, a black pill-shaped bar with white text: "Same quality. More clients."
-Tiny footer: "Studiv · AI Video Editing course   |   7-day money-back guarantee".
+The reference image on this page is a competitor ad. Match its layout, spacing, typography and polish as closely as possible, but do not copy its text, logo, brand name, footer, currency or lime-green color. Use only the text below.
+Vertical 4:5 graphic ad, warm off-white background (#F6F3EE) with a faint grid.
+Top-left: a small #FF5A1F square icon.
+Big bold black headline on two lines: "Two ways to edit." and "Pick one." — "Pick one." has a #FF5A1F highlighter stroke behind it.
+Layout, top to bottom, exactly like the reference: headline at the top-left, then two full-width cards stacked vertically (not overlapping, not tilted), then a black bar, then a small pill.
+Card 1: a white receipt-style card with a small grey monospace label "CLIENT VIDEO · THE OLD WAY" and a small red "SLOW" stamp. Rows, label on the left and value on the right: "Rough cut" "by hand", "Captions" "word by word", "Revisions" "start over", and a bold total row "Time per video" "4 hours".
+Card 2: the same receipt style with #FF5A1F background and white text, label "CLIENT VIDEO · AI PIPELINE" and a small white "DONE" stamp. Rows: "Rough cut" "AI", "Captions" "AI", "Revisions" "minutes", and a bold total row "Time per video" "60 minutes".
+Below the cards, a wide black rounded bar with white text: "Same clients. " followed by "4× the videos you can deliver." in #FF5A1F.
+Under it, a small black pill with a #FF5A1F dot and white text: "AI Video Editing course $79 · 7-day money-back guarantee".
 Render all text exactly as written, no other text.
 ```
 
@@ -135,12 +146,13 @@ Render all text exactly as written, no other text.
 上傳：`K1-C-03_ref_sarah_i002.jpg`
 
 ```
-The reference image on this page is a competitor ad. Use it only for the style: big bold text and a chat bubble over a casual phone-camera background. Do not copy its text, person, room or handwriting font. Use only the text below.
-Vertical 4:5 image. Background: a slightly blurred, casual photo of a home desk with a laptop and a phone, natural daylight, no people.
-At the top, a realistic direct-message chat bubble (white, rounded, with a small generic grey avatar circle and no name) that says: "Hey! Here's my product. I need an ad for it."
-Below, huge bold white text with a soft shadow: "Can you deliver it today?"
-At the bottom, smaller white text: "Learn the AI editing pipeline. 5 modules, 17 lessons."
-Footer: "Studiv · AI Video Editing course   |   7-day money-back guarantee".
+The reference image on this page is a competitor ad. Use it for the style: a casual phone-camera photo as the background, small handwritten-style text, huge bold white text and a chat screenshot on top. Do not copy its text, person, room or brand. Use only the text below.
+Vertical 4:5 image. Background: a slightly blurred, casual phone photo of a home desk with a laptop and a phone, natural daylight, no people.
+Top, small white handwritten-style text: "When a brand DMs you:"
+Then a realistic white direct-message bubble with a small generic grey avatar circle and no name: "Hey! Here's my product. I need an ad for it."
+Then huge bold white text with a soft shadow, on two lines: "CAN YOU DELIVER" "IT TODAY?"
+Under it, small white handwritten-style text with a hand-drawn underline: "with the AI editing pipeline, yes."
+Bottom, small white text: "AI Video Editing course by Studiv · 7-day money-back guarantee".
 Render all text exactly as written, no real brand names, no other text.
 ```
 
@@ -148,14 +160,15 @@ Render all text exactly as written, no real brand names, no other text.
 上傳：`K1-R-01_ref_simone_i006.jpg`
 
 ```
-The reference image on this page is a competitor ad. Match its layout, spacing, typography and polish, but do not copy its text, logo, brand name or green color. Use only the text below.
-Vertical 4:5 graphic ad, near-black background with a soft dark glow. A tilted rounded label at the top-left in #FF5A1F with white text: "Limited-time price".
-Big bold white headline: "The AI Video Editing course"
-Second line in #FF5A1F: "is $79 right now."
+The reference image on this page is a competitor ad. Match its layout, spacing, typography and polish as closely as possible, but do not copy its text, logo, brand name, footer, currency or green color. Use only the text below.
+Vertical 4:5 graphic ad, near-black background with a subtle grain and a soft dark-orange glow.
+A slightly tilted rounded label at the top-left, #FF5A1F background, white text: "Limited-time price".
+Big bold headline on two lines: "The AI Video Editing course" (white) and "is $79 right now." (#FF5A1F).
 Small grey text: "Regular price $149."
-A 2×2 grid of small dark rounded boxes, each with a check mark: "5 modules", "17 lessons", "8-stage pipeline", "One payment".
-A wide #FF5A1F button-style bar with white text: "See the course".
-Footer in small white text: "Studiv · AI Video Editing course   |   7-day money-back guarantee".
+A 2×2 grid of small dark rounded boxes, each with a #FF5A1F check mark: "5 modules", "17 lessons", "8-stage pipeline", "One payment".
+A wide #FF5A1F button-style bar with bold white text: "Get the course", and under it small grey text: "7-day money-back guarantee".
+Small grey text: "The $79 price is on the course page."
+Footer row: on the left, a small rounded #FF5A1F square icon with a white play symbol, next to two lines of text: "AI Video Editing" (white, bold) and "by Studiv" (grey, small). On the right, a dark rounded pill with a small shield icon and grey text: "7-day money-back guarantee".
 Render all text exactly as written, no other text.
 ```
 
