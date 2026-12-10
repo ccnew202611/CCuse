@@ -51,21 +51,22 @@ Clean, modern layout. Render all text exactly as written, no other text.
 ```
 
 ### K1-A-03｜大實話人像-差在剪法不在軟體
-上傳：Ethan 照片 + `K1-A-03_ref_simone_i016.jpg`
+上傳：Ethan 母圖 + `K1-A-03_ref_simone_i016.jpg`
 
 ```
-The person is Ethan: use the photo(s) of Ethan I uploaded in this chat. The reference image on this page is a competitor ad: use it only for the caption-bar layout, size and position. Do not use the person, brand, logo or green color from the reference image.
-Use Ethan exactly as he is in his photo. Do not change his face, hair, body, expression or clothes. Crop to vertical 4:5 so it looks like a paused frame from a talking-head video. Add two caption bars just below his chin, centered, styled like short-video captions with rounded corners:
+The person is Ethan: use the master photo of Ethan I uploaded in this chat. The reference image on this page is a competitor ad. Recreate its scene around Ethan: a similar background, room, lighting, camera angle and framing (a dim home studio, warm window light, a podcast microphone in front of him, talking to camera), and copy its caption-bar layout, size and position.
+Keep Ethan's identity exactly: same face, facial features, skin tone, hair and body type. It must clearly be the same real person. You may change his pose, expression and clothes to fit the scene (plain dark t-shirt, mid-sentence expression, a natural hand gesture). Never use the face or body of the person in the reference image, and do not copy its brand, logo or green color.
+Make it vertical 4:5 and photorealistic, like a paused frame from a talking-head video, not a polished studio portrait. Add two caption bars just below his chin, centered, styled like short-video captions with rounded corners:
 Bar 1: white background, bold black text: "The difference between a cheap edit and a great one"
 Bar 2: #FF5A1F background, bold white text: "isn't the software. It's the cuts."
 No other text, no logos, no watermarks.
 ```
 
 ### K1-B-01｜誰在教-數字背書
-上傳：Ethan 照片 + `K1-B-01_ref_simone_i018.jpg`
+上傳：Ethan 母圖 + `K1-B-01_ref_simone_i018.jpg`
 
 ```
-The person is Ethan: use the photo(s) of Ethan I uploaded in this chat for the small round avatar. The reference image on this page is a competitor ad: match its layout, spacing, typography and polish, but do not copy its text, numbers, person, logo, brand name or green color. Use only the text below.
+The person is Ethan: use the master photo of Ethan I uploaded in this chat for the small round avatar. The reference image on this page is a competitor ad: match its layout, spacing, typography and polish, but do not copy its text, numbers, person, logo, brand name or green color. Use only the text below.
 Vertical 4:5 graphic ad, near-black background with a soft dark glow. Small white text at the top-left: "Who's teaching this?"
 Three huge bold numbers stacked on the left, each with a small grey caption under it:
 "200K+" (white), caption "YouTube subscribers"
@@ -77,22 +78,24 @@ Render all text exactly as written, no other text.
 ```
 
 ### K1-B-02｜大實話人像-我不是剪輯師
-上傳：Ethan 照片 + `K1-B-02_ref_simone_i014.jpg`
+上傳：Ethan 母圖 + `K1-B-02_ref_simone_i014.jpg`
 
 ```
-The person is Ethan: use the photo(s) of Ethan I uploaded in this chat. The reference image on this page is a competitor ad: use it only for the caption-bar layout, size and position. Do not use the person, brand, logo or green color from the reference image.
-Use Ethan exactly as he is in his photo. Do not change his face, hair, body, expression or clothes. Crop to vertical 4:5 so it looks like a paused frame from a talking-head video. Add two caption bars just below his chin, centered, styled like short-video captions with rounded corners:
+The person is Ethan: use the master photo of Ethan I uploaded in this chat. The reference image on this page is a competitor ad. Recreate its scene around Ethan: a similar background, room, lighting, camera angle and framing (a dim home studio, warm window light, a podcast microphone in front of him, talking to camera), and copy its caption-bar layout, size and position.
+Keep Ethan's identity exactly: same face, facial features, skin tone, hair and body type. It must clearly be the same real person. You may change his pose, expression and clothes to fit the scene (plain dark t-shirt, mid-sentence expression, a natural hand gesture). Never use the face or body of the person in the reference image, and do not copy its brand, logo or green color.
+Make it vertical 4:5 and photorealistic, like a paused frame from a talking-head video, not a polished studio portrait. Add two caption bars just below his chin, centered, styled like short-video captions with rounded corners:
 Bar 1: white background, bold black text: "I'm not a video editor."
 Bar 2: #FF5A1F background, bold white text: "That's the point."
 No other text, no logos, no watermarks.
 ```
 
 ### K1-B-03｜大實話人像-120支片沒請剪輯師
-上傳：Ethan 照片 + `K1-B-03_ref_simone_i028.jpg`
+上傳：Ethan 母圖 + `K1-B-03_ref_simone_i028.jpg`
 
 ```
-The person is Ethan: use the photo(s) of Ethan I uploaded in this chat. The reference image on this page is a competitor ad: use it only for the caption-bar layout, size and position. Do not use the person, brand, logo or green color from the reference image.
-Use Ethan exactly as he is in his photo. Do not change his face, hair, body, expression or clothes. Crop to vertical 4:5 so it looks like a paused frame from a talking-head video. Add two caption bars just below his chin, centered, styled like short-video captions with rounded corners:
+The person is Ethan: use the master photo of Ethan I uploaded in this chat. The reference image on this page is a competitor ad. Recreate its scene around Ethan: a similar background, room, lighting, camera angle and framing (a dim home studio, warm window light, a podcast microphone in front of him, talking to camera), and copy its caption-bar layout, size and position.
+Keep Ethan's identity exactly: same face, facial features, skin tone, hair and body type. It must clearly be the same real person. You may change his pose, expression and clothes to fit the scene (plain dark t-shirt, mid-sentence expression, a natural hand gesture). Never use the face or body of the person in the reference image, and do not copy its brand, logo or green color.
+Make it vertical 4:5 and photorealistic, like a paused frame from a talking-head video, not a polished studio portrait. Add two caption bars just below his chin, centered, styled like short-video captions with rounded corners:
 Bar 1: white background, bold black text: "I've shipped 120+ videos"
 Bar 2: #FF5A1F background, bold white text: "without hiring an editor."
 No other text, no logos, no watermarks.
