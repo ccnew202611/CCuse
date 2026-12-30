@@ -5,5 +5,5 @@ export NODE_PATH="${NODE_PATH:-$(npm root -g)}"; VS="${VS:-sv01 sv02 sv03 sv04 s
 ${PYTHON:-python3} audio.py $VS
 [ -n "${AUDIO_ONLY:-}" ] || for v in $VS; do echo "$v 9x16"; echo "$v 4x5"; done | WORKERS=1 xargs -P4 -L1 node render.js
 for v in $VS; do n=$(node -p "require('./config.js').$v.file"); for f in 9x16 4x5; do
-  ffmpeg -v error -y -i build/${v}_$f.mp4 -i build/$v.wav -map 0:v -map 1:a -c:v copy -af "loudnorm=I=-15:TP=-2.5:LRA=9,aresample=48000" -c:a aac -b:a 256k -shortest -movflags +faststart "out/$n-$f.mp4"; done; done
+  ffmpeg -v error -y -i build/${v}_$f.mp4 -i build/$v.wav -map 0:v -map 1:a -c:v copy -af "loudnorm=I=-15:TP=-2.5:LRA=9,volume=-1.2dB,aresample=48000,alimiter=limit=0.7:level=0" -c:a aac -b:a 256k -shortest -movflags +faststart "out/$n-$f.mp4"; done; done
 ls -la out
