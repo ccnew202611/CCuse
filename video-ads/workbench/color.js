@@ -1,7 +1,7 @@
 // SV-04～06：彩色筆電版。0–1 秒下指令 → 1–7 秒一群 AI 逐段剪好（線稿→毛片→調色→上字）→ 播放成片 → CTA。畫面全由 seek(t) 決定。
 const Q=new URLSearchParams(location.search),V=CONFIG[Q.get('v')||'sv04'],F=Q.get('f')||'9x16',D=V.dur,E=V.E,B0=V.send,P=V.drop,LEN=V.shot,S=V.segs,N=S.length,ST=E-P;
 const H=F==='4x5'?1350:1920;$('#frame').style.height=H+'px';
-const L={'9x16':{title:[178,322],scr:[0,0,1],price:1142,cmd:1424,icons:62,end:[205,1]},'4x5':{title:[18,150],scr:[0,-194,.93],price:900,cmd:1140,icons:56,end:[44,.96]}}[F];
+const L={'9x16':{title:[178,322],scr:[0,0,1],price:968,cmd:1424,icons:62,end:[205,1]},'4x5':{title:[18,150],scr:[0,-214,.98],price:766,cmd:1118,icons:56,end:[44,.96]}}[F];
 const css=n=>getComputedStyle(document.body).getPropertyValue(n).trim(),C=[1,2,3,4,5,6,7,8].map(i=>css('--c'+i)),GLOW=['#f02c42','#f2a93a','#2fc48c','#4d86f5','#f0603a','#9a62e6'];
 const still=(s,k)=>`assets/still/${s.id}_${k}`,src=n=>`assets/clip/${n}.jpg`;S.forEach((s,i)=>s.id=V.lines[i]);
 const cl01=x=>Math.max(0,Math.min(1,x)),mix=(a,b,k)=>a+(b-a)*k,eo=x=>1-(1-cl01(x))**4,eio=x=>{x=cl01(x);return x*x*(3-2*x)},rnd=n=>{const x=Math.sin(n*127.1+3.7)*43758.5;return x-Math.floor(x)};
@@ -27,18 +27,18 @@ S.forEach((s,i)=>{const x=X(s.t),w=X(s.e)-x-3,k=(l,a,b,st,h='')=>el(`<div class=
   k(2,0,w,`background:${C[2]}`);k(3,0,w,`border:2px solid ${C[0]}`,Array.from({length:Math.ceil(w/44)},(_,q)=>`<img src="${still(s,q%2?'f.jpg':'c.jpg')}" style="left:${q*44}px">`).join('')+`<b>s${i+1}</b>`);k(4,0,w,`background:${C[1]}cc`)});
 $('#tot').textContent=`/ 00:${ST.toFixed(2).padStart(5,'0')}`;
 /* ---------- 預覽：分層與方框 ---------- */
-const PW=570,PH=992,sh=Object.fromEntries(['sf','sc','sm','sb','so','wipe'].map(i=>[i,$('#'+i)]));
+const PW=453,PH=806,sh=Object.fromEntries(['sf','sc','sm','sb','so','wipe'].map(i=>[i,$('#'+i)]));
 const bx=[C[5],C[4],C[6]].map(c=>{const e=el(`<div class="bx"><i style="border-color:${c}"></i>${[[0,0],[.5,0],[1,0],[0,.5],[1,.5],[0,1],[.5,1],[1,1]].map(p=>`<u style="left:calc(${p[0]*100}% - 6px);top:calc(${p[1]*100}% - 6px);border-color:${c}"></u>`).join('')}<code></code></div>`,$('#boxes'));e.c=c;return e});
 const rects=s=>{const b=s.box;return [[b[0]*PW,b[1]*PH,b[2]*PW,b[3]*PH],[(b[0]+b[2]*.12)*PW,(b[1]+b[3]*.42)*PH,b[2]*.5*PW,b[3]*.5*PH],[.29*PW,.722*PH,.42*PW,.048*PH]]};
 /* ---------- 游標群 ---------- */
 AG.forEach(a=>{a.e=el(`<div class="cur"><svg viewBox="0 0 30 34"><path d="M3 2L27 19L15.5 20.5L9.5 31Z" fill="${a.c}" stroke="#fff" stroke-width="2.4" stroke-linejoin="round"/></svg><span style="background:${a.c}">${a[0]}</span></div>`,$('#cursors'));a.l=document.createElementNS('http://www.w3.org/2000/svg','line');a.l.setAttribute('stroke',a.c);$('#th').appendChild(a.l)});
 // 每位 AI 在第 j 段要去的位置（介面座標）；hx＝時間軸播放頭
-const goal=(a,j,p,hx)=>{const s=S[j],r=rects(s),o=[656,54],w=(k,m)=>Math.sin((p*LEN+j)*k+m)*5;switch(a){
-  case 0:return [250+rnd(j)*170+p*90,150+w(3,1)];case 1:return [14+78+slx(j,p),360+(Math.floor(p*3.99))*41];case 2:return V.tasks?[356,362+Math.min(3,Math.floor((j+p)*4/N))*41]:[545+w(4,2),362+Math.min(3,j)*36+w(5,0)];
-  case 3:return [hx+4,613];case 4:return [hx+4,652];case 5:return [hx+4,692];case 6:return [hx+4,740];
+const goal=(a,j,p,hx)=>{const s=S[j],r=rects(s),o=[933,54],w=(k,m)=>Math.sin((p*LEN+j)*k+m)*5;switch(a){
+  case 0:return [250+rnd(j)*170+p*90,150+w(3,1)];case 1:return [14+78+slx(j,p),364+(Math.floor(p*3.99))*41];case 2:return V.tasks?[572,108+Math.min(3,Math.floor((j+p)*4/N))*50]:[800+w(4,2),104+Math.min(3,j)*36+w(5,0)];
+  case 3:return [hx+4,397];case 4:return [hx+4,436];case 5:return [hx+4,476];case 6:return [hx+4,524];
   case 7:return [o[0]+Math.min(PW-128,r[0][0]+r[0][2]-14),o[1]+r[0][1]+8];case 8:return [o[0]+r[2][0]+r[2][2]-6,o[1]+r[2][1]+r[2][3]-6];case 9:return [o[0]+r[1][0]+6,o[1]+r[1][1]+r[1][3]-2];
   case 10:{const q=p*2.4+j;return [o[0]+PW*(.5+.3*Math.cos(q)),o[1]+PH*(.60+.24*Math.sin(q))]}}};
-const slx=(j,p)=>{const k=Math.floor(p*3.99),v=mix(slv(j-1,k),slv(j,k),eo((p*4-k)*1.5));return (v+1)/2*142};
+const slx=(j,p)=>{const k=Math.floor(p*3.99),v=mix(slv(j-1,k),slv(j,k),eo((p*4-k)*1.5));return (v+1)/2*106};
 const avx=i=>{const a=AG[i].av;return [$('#avs').offsetLeft+a.offsetLeft+14,38]};
 /* ---------- 前景字 ---------- */
 const ov=$('#ov');
@@ -63,14 +63,14 @@ const eb=cmd.querySelector('em');tl.to(eb,{scale:.76,duration:.08},B0-.08).to(eb
 if(note){const [n,a]=note,p=a.querySelectorAll('path');gsap.set(n,{rotation:-3});tl.fromTo(n,{clipPath:'inset(-20% 100% -20% 0)',opacity:0},{clipPath:'inset(-20% -5% -20% 0)',opacity:1,duration:.6,ease:'power1.inOut'},.7);gsap.set(p,{strokeDasharray:'1 2',strokeDashoffset:1.02});gsap.set(a,{opacity:0});tl.set(a,{opacity:1},1.25).to(p[0],{strokeDashoffset:0,duration:.35},1.27).to(p[1],{strokeDashoffset:0,duration:.16},1.6)}
 playEnd();tl.set({},{},D);
 /* ---------- 逐格 ---------- */
-const G=PLATE.laptop,UQ=quad(1240,1060,G.still),photo=$('#photo'),clip=$('#clip'),cc=t=>`00:${String(Math.floor(t)).padStart(2,'0')}:${String(Math.floor(t%1*30)).padStart(2,'0')}`;$('#ui').style.transform=UQ;
+const G=PLATE.laptop,UQ=quad(1400,875,G.still),photo=$('#photo'),clip=$('#clip'),cc=t=>`00:${String(Math.floor(t)).padStart(2,'0')}:${String(Math.floor(t%1*30)).padStart(2,'0')}`;$('#ui').style.transform=UQ;
 const setSrc=async(e,u)=>{if(e.dataset.u!==u){e.dataset.u=u;e.src=u;await e.decode()}},op=(e,v)=>e.style.opacity=v;
 window.seek=async t=>{
   tl.seek(Math.min(t,D-.001),false);const T=t;t=Math.min(t,E-1/30);
-  const wob=k=>Math.sin(T*k*1.7+k)*.6+Math.sin(T*k*.9)*.4,[ox,oy,os]=L.scr,k=cam.s*os,cy=938;
+  const wob=k=>Math.sin(T*k*1.7+k)*.6+Math.sin(T*k*.9)*.4,[ox,oy,os]=L.scr,k=cam.s*os,cy=842;
   photo.style.transform=`translate(${540+wob(.8)*2.2+ox+cam.x+(-G.ox-540)*k}px,${cy+oy+wob(1.1)*2.2+cam.y+(-G.oy-cy)*k}px) rotate(${wob(.5)*.07}deg) scale(${k})`;photo.style.filter=cam.blur>.2?`blur(${cam.blur}px)`:'none';
   const bt=t-B0,done=t>=P-1e-6,on=bt>=0&&!done,j=done?S.findLastIndex(s=>t>=s.t-1e-6):Math.max(0,Math.min(N-1,Math.floor(bt/LEN+1e-6))),s=S[j],p=done?1:cl01((bt-j*LEN)/LEN);
-  const head=done?t:on?mix(s.t,s.e,eio(p)):P,hx=14+66+X(head);
+  const head=done?t:on?mix(s.t,s.e,eio(p)):P,hx=292+66+X(head);
   // 預覽
   op($('#empty'),bt<0?1:0);$('#shot').style.display=on?'block':'none';op(clip,done?1:0);let stage=['出片',C[2]];
   if(on){const [f1,f2,f3]=[.17,.34,.70];
@@ -90,8 +90,8 @@ window.seek=async t=>{
   $('#st').style.display=$('#fc').style.display=on?'flex':'none';$('#st b').textContent='s'+(j+1);$('#st span').textContent=stage[0];$('#st span').style.background=stage[1];$('#fc').textContent=`${String(Math.round((head-P)*30)).padStart(4,'0')}/${Math.round(ST*30)}`;
   // 色塊方框：先蓋住、放大到位，再揭開成字
   const rr=rects(s);bx.forEach((e,i)=>{const a=(p-.40-i*.05)/.16,r=rr[i],g=eo(a),v=on&&a>0?1:0;op(e,v*cl01((1-p)/.05));if(!v)return;const w=r[2]*mix(.15,1,g),h=r[3]*mix(.5,1,g);e.style.transform=`translate(${r[0]+(1-g)*60}px,${r[1]-(1-g)*40}px)`;e.style.width=w+'px';e.style.height=h+'px';
-    const fill=.86*cl01(1-(p-.70-i*.02)/.1);e.firstChild.style.background=e.c+Math.round(fill*255).toString(16).padStart(2,'0');e.lastChild.textContent=`${Math.round(r[0]*1.9)}, ${Math.round(r[1]*1.9)}  ${Math.round(w*1.9)}×${Math.round(h*1.9)}`});
-  const mb=$('#mbox');op(mb,on&&p>.04&&p<.36?.9:0);const g0=eo((p-.04)/.12);Object.assign(mb.style,{left:'10px',width:'550px',top:mix(500,230,g0)+'px',height:mix(200,752,g0)+'px'});
+    const fill=.86*cl01(1-(p-.70-i*.02)/.1);e.firstChild.style.background=e.c+Math.round(fill*255).toString(16).padStart(2,'0');e.lastChild.textContent=`${Math.round(r[0]*2.38)}, ${Math.round(r[1]*2.38)}  ${Math.round(w*2.38)}×${Math.round(h*2.38)}`});
+  const mb=$('#mbox');op(mb,on&&p>.04&&p<.36?.9:0);const g0=eo((p-.04)/.12);Object.assign(mb.style,{left:'10px',width:'433px',top:mix(400,187,g0)+'px',height:mix(160,609,g0)+'px'});
   $('#gd').innerHTML=on&&p>.42&&p<.95?`<path d="M${rr[0][0]} 0V${PH}M${rr[0][0]+rr[0][2]} 0V${PH}M0 ${rr[0][1]}H${PW}M0 ${rr[0][1]+rr[0][3]}H${PW}M${PW/2} 0V${PH}"/>`:'';
   // 面板
   const cn=done?N:on?j+(p>.9?1:0):0;$('#cuts').textContent=`${cn} 刀`;const rd=$('#rend');rd.textContent=done?'✓ 已出片':'算圖';rd.style.background=done?C[2]:'#26262d';rd.style.color=done?'#06281f':'#8c8a86';
