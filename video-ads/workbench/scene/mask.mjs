@@ -1,0 +1,2 @@
+import {removeBackground} from '@imgly/background-removal-node';import fs from 'fs';import path from 'path';
+const d=process.argv[2];for(const f of fs.readdirSync(d).filter(f=>f.endsWith('_c.png'))){const b=await removeBackground(new Blob([fs.readFileSync(path.join(d,f))],{type:'image/png'}),{model:'medium',output:{format:'image/png'}});fs.writeFileSync(path.join(d,f.replace('_c','_m')),Buffer.from(await b.arrayBuffer()))}

@@ -44,9 +44,35 @@ const CONFIG = {
     ticks:[1.5,2.7,3.9,5.1], readyAt:5.7, dropSeg:2, lines:['never','hook','raw','one','warm','pop','mag','pace','pro'],
     end:{...END,head:['買一次，永久剪，','不用再繳任何月費']},
   },
+  // ---- 彩色筆電版（SV-04～06）：rows＝兩行標題 [白色小字, 大字, 顏色]；icons＝三個 AI logo 放第幾行
+  sv04: {
+    page:'color', file:'261231-AI剪輯v2-SV04-版式B-每天不到9塊錢養AI團隊-拆價低門檻-有價',
+    rows:[['每天不到','9 塊錢','red'],['養一支','AI 剪輯團隊','gold']], size:[[60,158],[56,136]], icons:0,
+    priceLabel:'7×24 待命・一次買斷', price:'NT$3,250 起', cmdTag:'AI 剪輯團隊', cmd:'毛片丟進去，10 分鐘自動上字幕＋轉場字卡',
+    project:'口播短片', lines:['hook','raw','pop','mag','pace','ask'],
+    end:{...END,head:['每天不到 9 塊錢，','養一支 AI 剪輯團隊']},
+  },
+  sv05: {
+    page:'color', file:'261231-AI剪輯v2-SV05-版式A-拍完別再熬夜剪4小時-省時創作者-有價',
+    rows:[['拍完別再','熬夜剪','red'],['','4 小時','gold']], size:[[60,158],[56,158]], icons:0,
+    note:'10 分鐘剪完，直接去睡覺', tasks:['自動去口癖停頓','精準卡點節奏','動態字卡自動生成','零剪輯基礎可上手'],
+    priceLabel:'10 分鐘出片產線', price:'NT$3,250 起', cmdTag:'AI 剪輯團隊', cmd:'把今天的口播剪好，我先去睡了',
+    project:'今日口播', lines:['never','raw','ask','pop','pace','mag'],
+    end:{...END,head:['拍完別再熬夜剪，','10 分鐘剪完去睡覺']},
+  },
+  sv06: {
+    page:'color', file:'261231-AI剪輯v2-SV06-版式B-接1支5千剪輯案10分鐘交件-接案回本-有價',
+    rows:[['接 1 支','5 千剪輯案','red'],['10 分鐘','自動交件','gold']], size:[[60,150],[56,142]], icons:1,
+    priceLabel:'接一單直接回本', price:'NT$3,250 起', cmdTag:'接案神隊友', cmd:'套用客戶網感風格，輸出直式＋橫式成片',
+    project:'客戶案_01', lines:['raw','pace','hook','pop','mag','ask'],
+    end:{...END,head:['接 1 支 5 千剪輯案，','10 分鐘自動交件']},
+  },
 };
 // 由選句推出整條時間：segs / drop / end / dur，全部對齊影格
-for(const k of ['sv01','sv02','sv03']){const V=CONFIG[k];let f=0;
+for(const k of ['sv01','sv02','sv03','sv04','sv05','sv06']){const V=CONFIG[k],C=V.page==='color';
+  // 彩色版：0–1 秒打指令、1–7 秒每秒剪好一段（對拍）、第 7 秒出片並開始播放成片
+  if(C){V.send=1;V.shot=1;V.build=V.lines.length;V.dropSeg=0}
+  const f0=C?(V.send+V.build*V.shot)*FPS:0;let f=f0;
   V.segs=V.lines.map(n=>{const [a,b,name,cap,box]=LINE[n],s=Math.round(a*FPS),d=Math.round(b*FPS)-s,g={t:f/FPS,e:(f+d)/FPS,s:s/FPS,n:name,c:cap,box,clean:(CLEAN[n]||[0,1e4]).map(x=>Math.round(x*FPS))};f+=d;return g});
   V.drop=V.segs[V.dropSeg].t;V.push=V.drop-.3;V.E=f/FPS;V.dur=V.E+CTA_LEN;V.priceAt=V.priceSeg?V.segs[V.priceSeg].t:0}
 if (typeof module !== 'undefined') module.exports = CONFIG;

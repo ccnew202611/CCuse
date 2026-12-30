@@ -22,11 +22,12 @@ def add(b,x,t,g,pan=0.):
     if i<0: x=x[-i:]; i=0
     n=min(len(x),b.shape[0]-i)
     if n>0: b[i:i+n,0]+=x[:n]*g*np.sqrt((1-pan)/2)*1.41; b[i:i+n,1]+=x[:n]*g*np.sqrt((1+pan)/2)*1.41
-def music(drop,E,D):
+def music(drop,E,D,C2=False):
     # 拍點以 drop 為基準往前後推，讓重拍一定落在推近的那一格
     b=np.zeros((int(D*SR),2)); duck=np.ones(int(D*SR)); beat=.5; off=drop%2.0-2.0
     kick=lambda:(lambda t:np.sin(2*np.pi*(48*t+110*(1-np.exp(-t*32))/32))*env(.32,.001,11))(T(.32))
     ch=[[57,64,67,72,76],[53,60,64,69,72],[60,64,67,71,76],[55,62,65,71,74]]  # Am7 Fmaj7 Cmaj7 G7
+    if C2: ch=[[53,60,65,69,72],[55,62,67,71,74],[57,60,64,69,72],[60,64,67,72,76]]   # 彩色版：F G Am C，較明亮
     hz=lambda m:440*2**((m-69)/12)
     pads=np.zeros((int(D*SR),2)); bass=np.zeros_like(pads)
     for bar in range(int(D/2)+2):
@@ -75,6 +76,8 @@ def sfx(V):
         if i%2==0 and i+V['dropSeg']<n-1: add(b,click(),s['t']+.9,.4,.3); add(b,slide(),s['t']+.97,.22,.3)
         elif i%2: add(b,click(),s['t']+.85,.4,.3); add(b,pop(560),s['t']+.88,.15,.3)
     if V['priceAt']: a=V['priceAt']; add(b,pop(360),a,.35); add(b,ding(1568),a+.05,.18); add(b,ding(2349),a+.15,.13)
+    return ending(b,E)
+def ending(b,E):
     # 結尾 CTA
     add(b,riser(.9),E-.95,.2); add(b,whoosh(.6),E-.4,.5); add(b,boom(),E+.28,.42); add(b,enter(),E+.29,.6)
     for t in (.3,.5): add(b,whoosh(.25),E+t-.02,.2)
@@ -83,6 +86,22 @@ def sfx(V):
     for i in range(4): add(b,pop(440+i*60),E+2.2+i*.25,.28,(-.35,.35)[i%2]); add(b,ding([1046.5,1174.7,1318.5,1568][i]),E+2.4+i*.25,.12,(-.35,.35)[i%2])
     add(b,pop(330),E+3.35,.4); add(b,whoosh(.3),E+4.2,.12); add(b,enter(),E+4.62,.75); add(b,ding(1568),E+4.68,.24); add(b,ding(2349),E+4.8,.18)
     return b
+def sfx_color(V):
+    """彩色版：打字送出 → 每秒一段（掃線、毛片、劃過、三個方框、揭字）→ 出片"""
+    D=V['dur'];E=V['E'];P=V['drop'];b=np.zeros((int(D*SR),2)); n=len(V['cmd']); B=V['send']
+    add(b,whoosh(.6,3800),0,.3)
+    for i in range(n): add(b,key(),(i+1)/n*(B-.12)-.1*(1-(i+1)/n),.34,rng.uniform(-.3,.3))
+    for i in range(11): add(b,pop(500+i*45),.1+i*.05,.09,-.4+i*.05)
+    add(b,enter(),B,.8); add(b,whoosh(.35),B-.02,.4)
+    for j in range(V['build']):
+        t=B+j*V['shot']; add(b,whoosh(.2),t-.08,.22,(-1)**j*.3); add(b,slide(),t+.04,.35,.3); add(b,click(),t+.17,.5,.3); add(b,whoosh(.28,7000),t+.32,.34,.3)
+        for i in range(3): add(b,pop(420+i*130+j*25),t+.42+i*.05,.24,.1+i*.2)
+        add(b,ding([1046.5,1174.7,1318.5,1396.9,1568,1760][j%6]),t+.7,.15,.25); add(b,click(),t+.7,.45,.25)
+        for i in range(9): add(b,click(),t+.08+i*.1,.12,-.5+rng.uniform(0,.3))
+    add(b,riser(1.2),P-1.2,.2); add(b,whoosh(.5),P-.38,.5); add(b,boom(),P,.45); add(b,ding(1568),P+.06,.2); add(b,ding(2093),P+.15,.16)
+    for i,s in enumerate(V['segs'][1:]): add(b,whoosh(.22),s['t']-.11,.2,(-1)**i*.35)
+    if 'note' in V: add(b,filt(noise(.5),[1500,5200],'band')*np.abs(np.sin(np.linspace(0,11*np.pi,int(.5*SR))))*.5,.72,.24)
+    return ending(b,E)
 r0,src=wavfile.read('assets/clip/voice.wav'); src=src/32768.
 def voice(V):
     """成片原聲：逐句接上，句首句尾各 15ms 淡入淡出"""
@@ -90,8 +109,8 @@ def voice(V):
     for s in V['segs']:
         x=src[int(round(s['s']*SR)):int(round((s['s']+s['e']-s['t'])*SR))].copy();n=int(.015*SR);x[:n]*=np.linspace(0,1,n);x[-n:]*=np.linspace(1,0,n);i=int(round(s['t']*SR));b[i:i+len(x)]+=x
     return b
-for v in (sys.argv[1:] or ['sv01','sv02','sv03']):
-    V=C[v]; m=music(V['drop'],V['E'],V['dur']); s=sfx(V); vo=voice(V)
+for v in (sys.argv[1:] or [k for k in C if 'segs' in (C[k] if isinstance(C[k],dict) else {})]):
+    V=C[v]; cl=V.get('page')=='color'; m=music(V['drop'],V['E'],V['dur'],cl); s=(sfx_color if cl else sfx)(V); vo=voice(V)
     e=np.convolve(np.abs(vo),np.ones(4800)/4800,'same'); g=1-.5*np.clip(e/.08,0,1); g=np.convolve(g,np.ones(7200)/7200,'same')
     cta=np.clip((np.arange(len(vo))/SR-V['E']+.3)/.4,0,1); m=m*(1+.75*cta)[:,None]; s=s*(1+.5*cta)[:,None]
     x=m*.95*g[:,None]+s*.9+vo[:,None]*.9; x[:,:]=np.tanh(x*1.05); x*=.89/np.abs(x).max()

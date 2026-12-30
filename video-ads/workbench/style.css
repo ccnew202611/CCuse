@@ -3,13 +3,8 @@ html,body{background:#000;overflow:hidden}
 body{font-family:Inter,"Noto Sans TC",sans-serif;color:#e8e6e1}
 code{font-family:"JetBrains Mono","Noto Sans TC",monospace;font-style:normal}
 #frame{position:relative;width:1080px;height:1920px;overflow:hidden;background:#0D0E12}
-.scene{position:absolute;inset:0;perspective:2100px}
-.world{position:absolute;left:0;top:0;transform-style:preserve-3d;transform-origin:0 0}
-#wall{position:absolute;left:-1700px;top:-1500px;width:5000px;height:3750px;transform:translateZ(-900px)}
-#desk{position:absolute;left:-1000px;top:1115px;width:3600px;height:2250px;transform-origin:50% 0;transform:translateZ(-330px) rotateX(76deg)}
-#neck{position:absolute;left:660px;top:1000px;width:240px;height:150px;background:linear-gradient(90deg,#0a0b0d,#23262b 50%,#0a0b0d);transform:translateZ(-60px);filter:blur(4px)}
-#monitor{position:absolute;left:-16px;top:-16px;width:1592px;height:1052px;background:#050506;border-radius:16px;padding:16px;box-shadow:0 0 0 2px #26282c,0 0 130px 10px rgba(120,150,160,.10),0 60px 90px #000a}
-#ui{position:relative;width:1560px;height:1020px;background:#1b1c1c;overflow:hidden;border-radius:4px}
+#photo{position:absolute;left:0;top:0;width:1350px;height:2400px;transform-origin:0 0}#photo>img{position:absolute;inset:0;width:1350px;height:2400px}body:not(.color) #photo>img{filter:brightness(1.55) saturate(.95)}
+#ui{position:absolute;left:0;top:0;transform-origin:0 0;width:1560px;height:1020px;background:#1b1c1c;overflow:hidden;border-radius:4px}
 #ui>div{position:absolute}
 #menubar{left:0;top:0;width:100%;height:34px;background:#121313;display:flex;gap:22px;align-items:center;padding:0 20px;font-size:17px;color:#c9c7c2}
 #menubar i{flex:1}.bat{width:28px;height:13px;border-radius:4px;background:#d8d6d0}
@@ -49,7 +44,7 @@ code{font-family:"JetBrains Mono","Noto Sans TC",monospace;font-style:normal}
 #ph{position:absolute;left:36px;top:28px;width:2.5px;height:192px;background:#ff6b57}#ph:before{content:"";position:absolute;left:-7px;top:0;width:17px;height:14px;background:#ff6b57;clip-path:polygon(0 0,100% 0,100% 55%,50% 100%,0 55%)}
 #cursors{left:0;top:0;width:0;height:0}.cur{position:absolute;left:0;top:0;opacity:0}.cur svg{width:30px;height:34px;filter:drop-shadow(0 3px 4px #000a)}.cur span{position:absolute;left:24px;top:27px;font-size:18px;font-weight:700;white-space:nowrap;padding:3px 11px;border-radius:5px 12px 12px 12px;color:#08110d}.cur i{position:absolute;left:-22px;top:-22px;width:48px;height:48px;border-radius:50%;border:4px solid;opacity:0}
 #glass{inset:0;background:linear-gradient(112deg,rgba(255,255,255,.055) 0,rgba(255,255,255,.012) 32%,transparent 33%,transparent 70%,rgba(255,176,90,.05) 100%);box-shadow:inset 0 0 120px rgba(0,0,0,.45)}
-#vig{position:absolute;inset:0;background:radial-gradient(ellipse 80% 70% at 50% 48%,transparent 55%,rgba(4,5,8,.72) 100%)}
+#vig{position:absolute;inset:0;background:radial-gradient(ellipse 80% 70% at 50% 48%,transparent 62%,rgba(4,5,8,.5) 100%)}
 #shade{position:absolute;inset:0}
 #grain{position:absolute;inset:-256px;background:url(assets/grain.png);opacity:.05;mix-blend-mode:overlay}
 #ov{position:absolute;inset:0}#ov>*{position:absolute}
@@ -63,8 +58,6 @@ code{font-family:"JetBrains Mono","Noto Sans TC",monospace;font-style:normal}
 .icons{right:56px;display:flex;gap:16px}.icons div{width:68px;height:68px;border-radius:17px;background:#f6f5f1;display:grid;place-items:center;box-shadow:0 6px 20px #0008}.icons svg{width:42px;height:42px}
 .big{right:40px;text-align:right;white-space:nowrap;font-family:"Noto Sans TC";transform-origin:100% 60%}.big p{font-size:44px;font-weight:700;color:#fff;text-shadow:0 2px 14px #000,0 0 5px #000}.big b{display:block;font-size:164px;line-height:1.12;font-weight:900;letter-spacing:-.045em}
 .cmd{left:44px;width:992px;height:150px;background:#fff;border-radius:38px;box-shadow:0 18px 50px #000a;padding:18px 26px 0 32px;color:#1F2937;font-family:"Noto Sans TC"}.cmd small{display:inline-block;font-size:27px;font-weight:700;background:#eceef2;color:#5b6472;border-radius:12px;padding:3px 15px;line-height:1.4}.cmd p{font-size:39px;font-weight:700;margin-top:7px;white-space:nowrap;letter-spacing:-.01em}.cmd em{position:absolute;right:26px;top:36px;width:78px;height:78px;border-radius:50%;background:#101216;display:grid;place-items:center}.cmd em svg{width:40px;height:40px;stroke:#fff;stroke-width:5;fill:none;stroke-linecap:round;stroke-linejoin:round}.cmd i{display:inline-block;width:4px;height:42px;background:#1F2937;vertical-align:-7px;margin-left:4px}
-/* 避免 Chrome 以初始位置裁掉鏡頭外的圖層 */
-.world,#wall,#desk,#monitor,#neck{will-change:transform}
 .ck svg{overflow:visible}
 .cur.up span{top:-26px}
 #bubble p{font-size:24px;text-wrap:balance}
