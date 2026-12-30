@@ -2,3 +2,4 @@ node_modules/
 assets/
 build/
 out/
+__pycache__/
