@@ -68,8 +68,12 @@ const CONFIG = {
     end:{...END,head:['接 5 千的案子，','AI 做完自動交件']},
   },
 };
+// SV-01 兩行大標的兩個投放版本（取代舊標題 sv01，其餘內容相同）
+const two=(id,name,w,r,size)=>({...CONFIG.sv01,file:`261231-AI剪輯v2-SV01${id}-版式A-${name}-省錢主力-有價`,title2:[w,r,...size],end:{...CONFIG.sv01.end,head:[w+'，',r]}});
+CONFIG.sv01b=two('B','每月省下數萬外包費','短影音交給 AI 剪','每月省下數萬外包費',[82,112]);
+CONFIG.sv01c=two('C','外包1支5千AI3250剪到飽','外包 1 支要 5 千','AI 3,250 剪到飽',[82,124]);
 // 由選句推出整條時間：segs / drop / end / dur，全部對齊影格
-for(const k of ['sv01','sv02','sv03','sv04','sv05','sv06']){const V=CONFIG[k],C=V.page==='color';
+for(const k of ['sv01','sv01b','sv01c','sv02','sv03','sv04','sv05','sv06']){const V=CONFIG[k],C=V.page==='color';
   // 彩色版：0–1 秒打指令、1–7 秒每秒剪好一段（對拍）、第 7 秒出片並開始播放成片
   if(C){V.send=1;V.shot=1;V.build=V.lines.length;V.dropSeg=0}
   const f0=C?(V.send+V.build*V.shot)*FPS:0;let f=f0;
