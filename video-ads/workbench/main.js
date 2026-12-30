@@ -4,6 +4,8 @@ const H=F==='4x5'?1350:1920;$('#frame').style.height=H+'px';
 // 版面：set/push = [ui 頂邊 y, 縮放]；note=上排標註 y；nb=下方標註 y；end=[CTA 頂邊, 縮放]
 const L=({A:{'9x16':{title:196,note:346,set:[500,.667],push:[368,1.05],nb:1236,cta:1458,end:[205,1]},'4x5':{title:26,note:152,set:[272,.61],push:[166,.92],nb:950,cta:1138,end:[44,.96]}},
  B:{'9x16':{icons:184,title:246,note:410,set:[560,.667],push:[432,.95],nb:1290,big:1132,cmd:1424,end:[205,1]},'4x5':{icons:22,title:76,note:226,set:[336,.6],push:[222,.89],nb:990,big:880,cmd:1172,end:[44,.96]}}})[V.layout][F];
+// 兩行大標（V.title2＝[白字, 紅字, 白字級, 紅字級]）：標題變高，標註與螢幕一起下移
+if(V.title2)Object.assign(L,F==='4x5'?{title:8,note:226,set:[342,.555],push:[232,.84],nb:962}:{title:172,note:442,set:[592,.667],push:[442,.95],nb:1326});
 
 /* ---------- UI 內容 ---------- */
 $('#pj').textContent=V.project;$('#prompt').textContent=V.prompt;$('#rtext').textContent=V.reply;$('#lt').textContent=V.listTitle;$('#rd').textContent=V.ready;$('#rn').textContent=V.readyNote;$('#tool2').textContent='▸ Edit(timeline.json · 9 cuts)';
@@ -28,7 +30,7 @@ const sc=[];S.forEach((s,i)=>{sc.push(box(A2,'S',s.t,Math.min(1.15,s.e-s.t-.1),s
 const mc=box(M1,'M',0,E,wave(E*PPS,15,.6,'#79bfe6'));
 /* ---------- 前景文案 ---------- */
 const ov=$('#ov');let cta,big,cmd,icons,tag;
-const T3=V.title,title=el(`<div class="title" style="top:${L.title}px;font-size:${V.titleSize}px"><span class="wht">${T3[0]}</span><span class="red" style="font-size:${B?1.6:1.16}em">${T3[1]}</span>${T3[2]?`<span class="wht">${T3[2]}</span>`:''}</div>`,ov);
+const T3=V.title,tk=F==='4x5'?.84:1,title=el(V.title2?`<div class="title two" style="top:${L.title}px"><span class="wht" style="font-size:${V.title2[2]*tk}px">${V.title2[0]}</span><span class="red" style="font-size:${V.title2[3]*tk}px">${V.title2[1]}</span></div>`:`<div class="title" style="top:${L.title}px;font-size:${V.titleSize}px"><span class="wht">${T3[0]}</span><span class="red" style="font-size:${B?1.6:1.16}em">${T3[1]}</span>${T3[2]?`<span class="wht">${T3[2]}</span>`:''}</div>`,ov);
 // 三個手寫標註：左＝AI 工作區，右＝成片，下＝剪輯線
 const [sy,ss]=L.set,X=u=>540+(u-790)*ss,Y=u=>sy+u*ss,ny=L.note;
 const mk=(txt,css,p1,p2)=>{const n=el(`<div class="note" style="${css}">${txt}</div>`,ov),a=el(`<svg class="arr" width="1080" height="${H}" style="left:0;top:0"><path pathLength="1" d="${p1}"/><path pathLength="1" d="${p2}"/></svg>`,ov);return [n,a]};
