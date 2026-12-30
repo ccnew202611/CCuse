@@ -1,7 +1,7 @@
 // node render.js sv01 9x16            → build/sv01_9x16.mp4（無聲）
 // node render.js sv01 9x16 still 0,1  → build/still_*.png
 const {chromium}=require('playwright'),{spawn}=require('child_process'),fs=require('fs'),path=require('path'),C=require('./config.js');
-const [v,f,mode,ts]=process.argv.slice(2),H=f==='4x5'?1350:1920,N=C.dur*C.fps,W=+process.env.WORKERS||2;
+const [v,f,mode,ts]=process.argv.slice(2),H=f==='4x5'?1350:1920,N=Math.round(C[v].dur*C.fps),W=+process.env.WORKERS||2;
 const ic=n=>fs.readFileSync(`node_modules/simple-icons/icons/${n}.svg`,'utf8');
 const ICONS=[ic('claude').replace('<svg','<svg fill="#D97757"'),ic('openai').replace('<svg','<svg fill="#111"'),ic('googlegemini').replace('<svg','<svg fill="#4b7cf3"')];
 (async()=>{fs.mkdirSync('build',{recursive:true});const b=await chromium.launch({args:['--allow-file-access-from-files']});
