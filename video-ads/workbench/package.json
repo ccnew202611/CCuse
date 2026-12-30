@@ -1,0 +1,3 @@
+{"name":"studiv-workbench-ads","private":true,"type":"commonjs",
+"scripts":{"prepare-assets":"node prepare.js","render":"node render.js","audio":"python3 audio.py"},
+"dependencies":{"@fontsource/iansui":"*","@fontsource/inter":"*","@fontsource/jetbrains-mono":"*","@fontsource/noto-sans-tc":"*","gsap":"^3.15.1","simple-icons":"^13"}}

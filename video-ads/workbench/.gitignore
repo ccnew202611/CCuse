@@ -1,0 +1,5 @@
+node_modules/
+assets/clip/
+assets/*.png
+build/
+out/
